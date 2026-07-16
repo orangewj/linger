@@ -1,0 +1,97 @@
+/* base.css —— 变量、reset、字号、iPad 适配基础 */
+
+:root {
+  --c-bg:        #F7FAFF;
+  --c-surface:   #FFFFFF;
+  --c-primary:   #5DAEDE;
+  --c-primary-d: #2E80B8;
+  --c-accent:    #F7B801;
+  --c-success:   #27AE60;
+  --c-danger:    #E74C3C;
+  --c-text:      #2E3440;
+  --c-muted:     #8896A6;
+  --c-border:    #E5EEF7;
+  --c-locked:    #D5DBE3;
+  --radius:      18px;
+  --radius-sm:   12px;
+  --shadow-sm:   0 2px 8px rgba(46, 128, 184, .08);
+  --shadow-md:   0 6px 20px rgba(46, 128, 184, .15);
+  --font-body:   -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-ipa:    "Noto Sans", "Charis SIL", "Lucida Sans Unicode", "Segoe UI", sans-serif;
+  --tap-min:     60px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0;
+  height: 100%;
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-body);
+  font-size: clamp(16px, 1.6vw, 20px);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+h1, h2, h3, h4, p { margin: 0; }
+ul, ol { list-style: none; padding: 0; margin: 0; }
+a { color: inherit; text-decoration: none; }
+
+img, svg { display: block; max-width: 100%; }
+
+/* 支持 IPA 字符：优先系统字体，若需要可挂载 Noto Sans IPA */
+.ipa {
+  font-family: var(--font-ipa);
+  font-feature-settings: "kern";
+}
+
+/* 隐藏滚动条但可滚 */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* 通用弹性动画：答对/星星 */
+@keyframes pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: .4; transform: scale(1.6); }
+}
+.pop   { animation: pop .4s ease; }
+.shake { animation: shake .3s ease; }
+.fade-in { animation: fadeIn .3s ease both; }
+
+/* 尊重系统减少动画偏好 */
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001s !important; transition-duration: 0.001s !important; }
+}

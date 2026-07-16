@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>音标星球 · 英标学习乐园</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="音标星球" />
+  <meta name="theme-color" content="#5DAEDE" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/ui.css" />
+</head>
+<body>
+  <!-- 用户登录界面 -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-inner">
+      <div class="login-logo">🚀</div>
+      <h1 class="login-title">音标星球</h1>
+      <p class="login-subtitle">选择或创建你的探险家</p>
+
+      <!-- 已有用户列表 -->
+      <div id="user-list" class="user-list"></div>
+
+      <!-- 新建用户表单 -->
+      <div id="new-user-form" class="new-user-form" hidden>
+        <div class="form-card">
+          <h3>🆕 新探险家</h3>
+          <input id="new-username" type="text" placeholder="输入你的名字" maxlength="12" autocomplete="off" />
+          <input id="new-password" type="password" placeholder="设置密码（可选）" maxlength="20" autocomplete="off" />
+          <div class="form-actions">
+            <button id="cancel-new" class="btn btn-ghost">取消</button>
+            <button id="confirm-new" class="btn btn-primary">开始探险</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 添加新用户按钮 -->
+      <button id="add-user-btn" class="btn btn-add-user">➕ 新建用户</button>
+
+      <!-- 家长入口 -->
+      <button id="parent-entry-btn" class="btn btn-parent-entry">👨‍👩‍👧 家长入口</button>
+
+      <!-- 密码输入弹窗 -->
+      <div id="pwd-modal" class="pwd-modal" hidden>
+        <div class="pwd-modal-card">
+          <h3>🔒 请输入密码</h3>
+          <p id="pwd-modal-name" class="pwd-modal-name"></p>
+          <input id="pwd-input" type="password" placeholder="密码" maxlength="20" autocomplete="off" />
+          <p id="pwd-error" class="pwd-error" hidden>密码错误，请重试</p>
+          <div class="form-actions">
+            <button id="pwd-cancel" class="btn btn-ghost">取消</button>
+            <button id="pwd-confirm" class="btn btn-primary">进入</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 管理员登录弹窗 -->
+      <div id="admin-modal" class="pwd-modal" hidden>
+        <div class="pwd-modal-card">
+          <h3>👨‍👩‍👧 家长登录</h3>
+          <input id="admin-name-input" type="text" placeholder="管理员账号" value="admin" maxlength="20" autocomplete="off" />
+          <input id="admin-pwd-input" type="password" placeholder="密码" maxlength="30" autocomplete="off" />
+          <p id="admin-pwd-error" class="pwd-error" hidden>账号或密码错误</p>
+          <div class="form-actions">
+            <button id="admin-cancel" class="btn btn-ghost">取消</button>
+            <button id="admin-confirm" class="btn btn-primary">进入</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 首屏"开始"按钮：用于解锁 iOS 音频（AudioContext + speechSynthesis 首次必须由用户手势触发） -->
+  <div id="splash" class="splash">
+    <div class="splash-inner">
+      <div class="logo">🚀</div>
+      <h1 id="app-title">音标星球</h1>
+      <p class="subtitle">和小恐龙一起，学好英语英标！</p>
+      <button id="start-btn" class="btn btn-primary btn-big">开始探险</button>
+      <p class="tips">建议在 iPad 上横屏使用 · 需要打开声音</p>
+    </div>
+  </div>
+
+  <!-- 主应用容器 -->
+  <div id="app" hidden>
+    <header class="topbar">
+      <button class="icon-btn" data-nav="#/map" aria-label="回到地图">🗺️</button>
+      <div class="topbar-mid">
+        <span id="user-chip" class="chip chip-user">👤 <b></b></span>
+        <span id="star-count" class="chip">⭐ <b>0</b></span>
+        <span id="dino-food" class="chip">🎵 <b>0</b></span>
+      </div>
+      <div class="topbar-right">
+        <button id="switch-user-btn" class="icon-btn" title="切换用户">🔄</button>
+        <button class="icon-btn" data-nav="#/stickers" aria-label="贴纸册">🏆</button>
+      </div>
+    </header>
+    <main id="view" class="view"></main>
+    <footer class="tabbar">
+      <a href="#/map" class="tab">🗺️ 地图</a>
+      <a href="#/stickers" class="tab">🏆 贴纸</a>
+      <a href="#/dino" class="tab">🦕 小恐龙</a>
+    </footer>
+  </div>
+
+  <!-- 家长后台弹窗容器 -->
+  <div id="modal-root"></div>
+
+  <!-- 全局提示 toast -->
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

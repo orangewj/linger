@@ -1,0 +1,134 @@
+{
+  "order": ["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8", "ch9", "ch10", "chX1", "chX2"],
+  "chapters": {
+    "ch1": {
+      "title": "短元音星球",
+      "emoji": "🌱",
+      "color": "#8ED081",
+      "phonemes": ["i_short", "e", "ae", "schwa", "o_short", "u_short", "schwa_weak"],
+      "intro": "元音就像唱歌，先学最短的 7 个音！",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_seedling"
+    },
+    "ch2": {
+      "title": "长元音星球",
+      "emoji": "🌊",
+      "color": "#5DAEDE",
+      "phonemes": ["i_long", "a_long", "o_long", "u_long", "er_long"],
+      "intro": "长元音要拖长音，像海浪一样长长的~",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_dolphin"
+    },
+    "ch3": {
+      "title": "合口双元音",
+      "emoji": "🌈",
+      "color": "#F5A623",
+      "phonemes": ["ei", "ai", "oi", "au", "ou"],
+      "intro": "两个音手拉手，从一个滑到另一个！",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_rainbow"
+    },
+    "ch4": {
+      "title": "集中双元音",
+      "emoji": "🍃",
+      "color": "#4EB8A7",
+      "phonemes": ["ie", "ea", "ua"],
+      "intro": "结尾都滑向偷懒音 /ə/，注意听尾巴~",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_leaf",
+      "locked": true
+    },
+    "ch5": {
+      "title": "爆破音星球",
+      "emoji": "💥",
+      "color": "#E85D75",
+      "phonemes": ["p", "b", "t", "d", "k", "g"],
+      "intro": "清浊配对！手放喉咙感受震动~",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_boom",
+      "locked": true
+    },
+    "ch6": {
+      "title": "摩擦音星球",
+      "emoji": "💨",
+      "color": "#9B72CB",
+      "phonemes": ["f", "v", "s", "z", "th_unv", "th_v", "sh", "zh", "h"],
+      "intro": "气流从缝里挤出来，像蛇的嘶嘶声~",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_snake",
+      "locked": true
+    },
+    "ch7": {
+      "title": "塞擦音星球",
+      "emoji": "⚡",
+      "color": "#F7B801",
+      "phonemes": ["ch", "j_dz", "tr", "dr", "ts", "dz"],
+      "intro": "两个音快速合体！",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_bolt",
+      "locked": true
+    },
+    "ch8": {
+      "title": "鼻音舌侧音",
+      "emoji": "👃",
+      "color": "#F78CA0",
+      "phonemes": ["m", "n", "ng", "l"],
+      "intro": "捏住鼻子还发得出音吗？试试看~",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_nose",
+      "locked": true
+    },
+    "ch9": {
+      "title": "半元音卷舌",
+      "emoji": "🐉",
+      "color": "#5B84B1",
+      "phonemes": ["r", "j", "w"],
+      "intro": "卷起舌头像小龙，学会 /r/ 就厉害了！",
+      "steps": ["look", "listen", "discriminate", "match", "boss"],
+      "passStars": 1,
+      "reward": "sticker_dragon",
+      "locked": true
+    },
+    "ch10": {
+      "title": "字母组合总复习",
+      "emoji": "🧩",
+      "color": "#6C5CE7",
+      "phonemes": [],
+      "intro": "看到字母组合就知道怎么读！",
+      "steps": ["phonics", "boss"],
+      "passStars": 1,
+      "reward": "sticker_puzzle",
+      "locked": true
+    },
+    "chX1": {
+      "title": "重音与音节",
+      "emoji": "🎵",
+      "color": "#00B894",
+      "phonemes": [],
+      "intro": "找到单词里最响亮的那一节！",
+      "steps": ["stress", "boss"],
+      "passStars": 1,
+      "reward": "sticker_music",
+      "locked": true
+    },
+    "chX2": {
+      "title": "综合闯关 BOSS",
+      "emoji": "👑",
+      "color": "#D63031",
+      "phonemes": [],
+      "intro": "陌生词也能读出来！挑战自己~",
+      "steps": ["mystery", "boss"],
+      "passStars": 1,
+      "reward": "sticker_crown",
+      "locked": true
+    }
+  }
+}

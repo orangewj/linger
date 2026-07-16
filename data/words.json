@@ -1,0 +1,9156 @@
+{
+  "sit": {
+    "ipa": "sɪt",
+    "phonemes": [
+      "s",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "sit"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "坐",
+    "emoji": "🪑"
+  },
+  "fish": {
+    "ipa": "fɪʃ",
+    "phonemes": [
+      "f",
+      "i_short",
+      "sh"
+    ],
+    "syllables": [
+      "fish"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鱼",
+    "emoji": "🐟"
+  },
+  "big": {
+    "ipa": "bɪɡ",
+    "phonemes": [
+      "b",
+      "i_short",
+      "g"
+    ],
+    "syllables": [
+      "big"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "大的",
+    "emoji": "🐘"
+  },
+  "ship": {
+    "ipa": "ʃɪp",
+    "phonemes": [
+      "sh",
+      "i_short",
+      "p"
+    ],
+    "syllables": [
+      "ship"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "船",
+    "emoji": "🚢"
+  },
+  "pig": {
+    "ipa": "pɪɡ",
+    "phonemes": [
+      "p",
+      "i_short",
+      "g"
+    ],
+    "syllables": [
+      "pig"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "猪",
+    "emoji": "🐷"
+  },
+  "six": {
+    "ipa": "sɪks",
+    "phonemes": [
+      "s",
+      "i_short",
+      "k",
+      "s"
+    ],
+    "syllables": [
+      "six"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "六",
+    "emoji": "6️⃣"
+  },
+  "milk": {
+    "ipa": "mɪlk",
+    "phonemes": [
+      "m",
+      "i_short",
+      "l",
+      "k"
+    ],
+    "syllables": [
+      "milk"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "牛奶",
+    "emoji": "🥛"
+  },
+  "hill": {
+    "ipa": "hɪl",
+    "phonemes": [
+      "h",
+      "i_short",
+      "l"
+    ],
+    "syllables": [
+      "hill"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "小山",
+    "emoji": "⛰️"
+  },
+  "ring": {
+    "ipa": "rɪŋ",
+    "phonemes": [
+      "r",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "ring"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "戒指",
+    "emoji": "💍"
+  },
+  "swim": {
+    "ipa": "swɪm",
+    "phonemes": [
+      "s",
+      "w",
+      "i_short",
+      "m"
+    ],
+    "syllables": [
+      "swim"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "游泳",
+    "emoji": "🏊"
+  },
+  "bed": {
+    "ipa": "bed",
+    "phonemes": [
+      "b",
+      "e",
+      "d"
+    ],
+    "syllables": [
+      "bed"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "床",
+    "emoji": "🛏️"
+  },
+  "pen": {
+    "ipa": "pen",
+    "phonemes": [
+      "p",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "pen"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "钢笔",
+    "emoji": "🖊️"
+  },
+  "red": {
+    "ipa": "red",
+    "phonemes": [
+      "r",
+      "e",
+      "d"
+    ],
+    "syllables": [
+      "red"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "红色",
+    "emoji": "🟥"
+  },
+  "leg": {
+    "ipa": "leɡ",
+    "phonemes": [
+      "l",
+      "e",
+      "g"
+    ],
+    "syllables": [
+      "leg"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "腿",
+    "emoji": "🦵"
+  },
+  "ten": {
+    "ipa": "ten",
+    "phonemes": [
+      "t",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "ten"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "十",
+    "emoji": "🔟"
+  },
+  "hen": {
+    "ipa": "hen",
+    "phonemes": [
+      "h",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "hen"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "母鸡",
+    "emoji": "🐔"
+  },
+  "pet": {
+    "ipa": "pet",
+    "phonemes": [
+      "p",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "pet"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "宠物",
+    "emoji": "🐾"
+  },
+  "wet": {
+    "ipa": "wet",
+    "phonemes": [
+      "w",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "wet"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "湿的",
+    "emoji": "💧"
+  },
+  "head": {
+    "ipa": "hed",
+    "phonemes": [
+      "h",
+      "e",
+      "d"
+    ],
+    "syllables": [
+      "head"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "头",
+    "emoji": "🗣️"
+  },
+  "cat": {
+    "ipa": "kæt",
+    "phonemes": [
+      "k",
+      "ae",
+      "t"
+    ],
+    "syllables": [
+      "cat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "猫",
+    "emoji": "🐱"
+  },
+  "hat": {
+    "ipa": "hæt",
+    "phonemes": [
+      "h",
+      "ae",
+      "t"
+    ],
+    "syllables": [
+      "hat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "帽子",
+    "emoji": "🎩"
+  },
+  "bag": {
+    "ipa": "bæɡ",
+    "phonemes": [
+      "b",
+      "ae",
+      "g"
+    ],
+    "syllables": [
+      "bag"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "书包",
+    "emoji": "🎒"
+  },
+  "apple": {
+    "ipa": "ˈæpl",
+    "phonemes": [
+      "ae",
+      "p",
+      "l"
+    ],
+    "syllables": [
+      "ap",
+      "ple"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "苹果",
+    "emoji": "🍎"
+  },
+  "man": {
+    "ipa": "mæn",
+    "phonemes": [
+      "m",
+      "ae",
+      "n"
+    ],
+    "syllables": [
+      "man"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "男人",
+    "emoji": "👨"
+  },
+  "dad": {
+    "ipa": "dæd",
+    "phonemes": [
+      "d",
+      "ae",
+      "d"
+    ],
+    "syllables": [
+      "dad"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爸爸",
+    "emoji": "👨"
+  },
+  "map": {
+    "ipa": "mæp",
+    "phonemes": [
+      "m",
+      "ae",
+      "p"
+    ],
+    "syllables": [
+      "map"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "地图",
+    "emoji": "🗺️"
+  },
+  "sad": {
+    "ipa": "sæd",
+    "phonemes": [
+      "s",
+      "ae",
+      "d"
+    ],
+    "syllables": [
+      "sad"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "难过",
+    "emoji": "😢"
+  },
+  "fan": {
+    "ipa": "fæn",
+    "phonemes": [
+      "f",
+      "ae",
+      "n"
+    ],
+    "syllables": [
+      "fan"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "风扇",
+    "emoji": "🌀"
+  },
+  "rat": {
+    "ipa": "ræt",
+    "phonemes": [
+      "r",
+      "ae",
+      "t"
+    ],
+    "syllables": [
+      "rat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "老鼠",
+    "emoji": "🐀"
+  },
+  "cup": {
+    "ipa": "kʌp",
+    "phonemes": [
+      "k",
+      "schwa",
+      "p"
+    ],
+    "syllables": [
+      "cup"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "杯子",
+    "emoji": "🥤"
+  },
+  "sun": {
+    "ipa": "sʌn",
+    "phonemes": [
+      "s",
+      "schwa",
+      "n"
+    ],
+    "syllables": [
+      "sun"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "太阳",
+    "emoji": "☀️"
+  },
+  "bus": {
+    "ipa": "bʌs",
+    "phonemes": [
+      "b",
+      "schwa",
+      "s"
+    ],
+    "syllables": [
+      "bus"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "公交车",
+    "emoji": "🚌"
+  },
+  "mother": {
+    "ipa": "ˈmʌðə",
+    "phonemes": [
+      "m",
+      "schwa",
+      "th_v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "mo",
+      "ther"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "妈妈",
+    "emoji": "👩"
+  },
+  "run": {
+    "ipa": "rʌn",
+    "phonemes": [
+      "r",
+      "schwa",
+      "n"
+    ],
+    "syllables": [
+      "run"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "跑",
+    "emoji": "🏃"
+  },
+  "nut": {
+    "ipa": "nʌt",
+    "phonemes": [
+      "n",
+      "schwa",
+      "t"
+    ],
+    "syllables": [
+      "nut"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "坚果",
+    "emoji": "🥜"
+  },
+  "duck": {
+    "ipa": "dʌk",
+    "phonemes": [
+      "d",
+      "schwa",
+      "k"
+    ],
+    "syllables": [
+      "duck"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鸭子",
+    "emoji": "🦆"
+  },
+  "mud": {
+    "ipa": "mʌd",
+    "phonemes": [
+      "m",
+      "schwa",
+      "d"
+    ],
+    "syllables": [
+      "mud"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "泥巴",
+    "emoji": "🟫"
+  },
+  "luck": {
+    "ipa": "lʌk",
+    "phonemes": [
+      "l",
+      "schwa",
+      "k"
+    ],
+    "syllables": [
+      "luck"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "运气",
+    "emoji": "🍀"
+  },
+  "love": {
+    "ipa": "lʌv",
+    "phonemes": [
+      "l",
+      "schwa",
+      "v"
+    ],
+    "syllables": [
+      "love"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爱",
+    "emoji": "❤️"
+  },
+  "hot": {
+    "ipa": "hɒt",
+    "phonemes": [
+      "h",
+      "o_short",
+      "t"
+    ],
+    "syllables": [
+      "hot"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "热的",
+    "emoji": "🔥"
+  },
+  "dog": {
+    "ipa": "dɒɡ",
+    "phonemes": [
+      "d",
+      "o_short",
+      "g"
+    ],
+    "syllables": [
+      "dog"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "狗",
+    "emoji": "🐶"
+  },
+  "box": {
+    "ipa": "bɒks",
+    "phonemes": [
+      "b",
+      "o_short",
+      "k",
+      "s"
+    ],
+    "syllables": [
+      "box"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "盒子",
+    "emoji": "📦"
+  },
+  "clock": {
+    "ipa": "klɒk",
+    "phonemes": [
+      "k",
+      "l",
+      "o_short",
+      "k"
+    ],
+    "syllables": [
+      "clock"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "时钟",
+    "emoji": "⏰"
+  },
+  "top": {
+    "ipa": "tɒp",
+    "phonemes": [
+      "t",
+      "o_short",
+      "p"
+    ],
+    "syllables": [
+      "top"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "顶部",
+    "emoji": "🔝"
+  },
+  "pot": {
+    "ipa": "pɒt",
+    "phonemes": [
+      "p",
+      "o_short",
+      "t"
+    ],
+    "syllables": [
+      "pot"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "锅",
+    "emoji": "🍲"
+  },
+  "fox": {
+    "ipa": "fɒks",
+    "phonemes": [
+      "f",
+      "o_short",
+      "k",
+      "s"
+    ],
+    "syllables": [
+      "fox"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "狐狸",
+    "emoji": "🦊"
+  },
+  "sock": {
+    "ipa": "sɒk",
+    "phonemes": [
+      "s",
+      "o_short",
+      "k"
+    ],
+    "syllables": [
+      "sock"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "袜子",
+    "emoji": "🧦"
+  },
+  "shop": {
+    "ipa": "ʃɒp",
+    "phonemes": [
+      "sh",
+      "o_short",
+      "p"
+    ],
+    "syllables": [
+      "shop"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "商店",
+    "emoji": "🛍️"
+  },
+  "frog": {
+    "ipa": "frɒɡ",
+    "phonemes": [
+      "f",
+      "r",
+      "o_short",
+      "g"
+    ],
+    "syllables": [
+      "frog"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "青蛙",
+    "emoji": "🐸"
+  },
+  "book": {
+    "ipa": "bʊk",
+    "phonemes": [
+      "b",
+      "u_short",
+      "k"
+    ],
+    "syllables": [
+      "book"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "书",
+    "emoji": "📖"
+  },
+  "look": {
+    "ipa": "lʊk",
+    "phonemes": [
+      "l",
+      "u_short",
+      "k"
+    ],
+    "syllables": [
+      "look"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "看",
+    "emoji": "👀"
+  },
+  "put": {
+    "ipa": "pʊt",
+    "phonemes": [
+      "p",
+      "u_short",
+      "t"
+    ],
+    "syllables": [
+      "put"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "放",
+    "emoji": "🫳"
+  },
+  "foot": {
+    "ipa": "fʊt",
+    "phonemes": [
+      "f",
+      "u_short",
+      "t"
+    ],
+    "syllables": [
+      "foot"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "脚",
+    "emoji": "🦶"
+  },
+  "good": {
+    "ipa": "ɡʊd",
+    "phonemes": [
+      "g",
+      "u_short",
+      "d"
+    ],
+    "syllables": [
+      "good"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "好的",
+    "emoji": "👍"
+  },
+  "wood": {
+    "ipa": "wʊd",
+    "phonemes": [
+      "w",
+      "u_short",
+      "d"
+    ],
+    "syllables": [
+      "wood"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "木头",
+    "emoji": "🪵"
+  },
+  "cook": {
+    "ipa": "kʊk",
+    "phonemes": [
+      "k",
+      "u_short"
+    ],
+    "syllables": [
+      "cook"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "烹饪",
+    "emoji": "👨‍🍳"
+  },
+  "hook": {
+    "ipa": "hʊk",
+    "phonemes": [
+      "h",
+      "u_short",
+      "k"
+    ],
+    "syllables": [
+      "hook"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "钩子",
+    "emoji": "🪝"
+  },
+  "about": {
+    "ipa": "əˈbaʊt",
+    "phonemes": [
+      "schwa_weak",
+      "b",
+      "au",
+      "t"
+    ],
+    "syllables": [
+      "a",
+      "bout"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "关于",
+    "emoji": "💭"
+  },
+  "sofa": {
+    "ipa": "ˈsəʊfə",
+    "phonemes": [
+      "s",
+      "ou",
+      "f",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "so",
+      "fa"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "沙发",
+    "emoji": "🛋️"
+  },
+  "teacher": {
+    "ipa": "ˈtiːtʃə",
+    "phonemes": [
+      "t",
+      "i_long",
+      "ch",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "tea",
+      "cher"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "老师",
+    "emoji": "👩‍🏫"
+  },
+  "banana": {
+    "ipa": "bəˈnɑːnə",
+    "phonemes": [
+      "b",
+      "schwa_weak",
+      "n",
+      "a_long",
+      "n",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ba",
+      "na",
+      "na"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "香蕉",
+    "emoji": "🍌"
+  },
+  "panda": {
+    "ipa": "ˈpændə",
+    "phonemes": [
+      "p",
+      "ae",
+      "n",
+      "d",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "pan",
+      "da"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "熊猫",
+    "emoji": "🐼"
+  },
+  "water": {
+    "ipa": "ˈwɔːtə",
+    "phonemes": [
+      "w",
+      "o_long",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "wa",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "水",
+    "emoji": "💧"
+  },
+  "see": {
+    "ipa": "siː",
+    "phonemes": [
+      "s",
+      "i_long"
+    ],
+    "syllables": [
+      "see"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "看见",
+    "emoji": "👁️"
+  },
+  "tree": {
+    "ipa": "triː",
+    "phonemes": [
+      "tr",
+      "i_long"
+    ],
+    "syllables": [
+      "tree"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "树",
+    "emoji": "🌳"
+  },
+  "meet": {
+    "ipa": "miːt",
+    "phonemes": [
+      "m",
+      "i_long",
+      "t"
+    ],
+    "syllables": [
+      "meet"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "遇见",
+    "emoji": "🤝"
+  },
+  "sheep": {
+    "ipa": "ʃiːp",
+    "phonemes": [
+      "sh",
+      "i_long",
+      "p"
+    ],
+    "syllables": [
+      "sheep"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "绵羊",
+    "emoji": "🐑"
+  },
+  "tea": {
+    "ipa": "tiː",
+    "phonemes": [
+      "t",
+      "i_long"
+    ],
+    "syllables": [
+      "tea"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "茶",
+    "emoji": "🍵"
+  },
+  "read": {
+    "ipa": "riːd",
+    "phonemes": [
+      "r",
+      "i_long",
+      "d"
+    ],
+    "syllables": [
+      "read"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "读",
+    "emoji": "📚"
+  },
+  "green": {
+    "ipa": "ɡriːn",
+    "phonemes": [
+      "g",
+      "r",
+      "i_long",
+      "n"
+    ],
+    "syllables": [
+      "green"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "绿色",
+    "emoji": "🟢"
+  },
+  "sweet": {
+    "ipa": "swiːt",
+    "phonemes": [
+      "s",
+      "w",
+      "i_long",
+      "t"
+    ],
+    "syllables": [
+      "sweet"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "甜的",
+    "emoji": "🍬"
+  },
+  "key": {
+    "ipa": "kiː",
+    "phonemes": [
+      "k",
+      "i_long"
+    ],
+    "syllables": [
+      "key"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "钥匙",
+    "emoji": "🔑"
+  },
+  "me": {
+    "ipa": "miː",
+    "phonemes": [
+      "m",
+      "i_long"
+    ],
+    "syllables": [
+      "me"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "我",
+    "emoji": "🙋"
+  },
+  "car": {
+    "ipa": "kɑː",
+    "phonemes": [
+      "k",
+      "a_long"
+    ],
+    "syllables": [
+      "car"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "汽车",
+    "emoji": "🚗"
+  },
+  "star": {
+    "ipa": "stɑː",
+    "phonemes": [
+      "s",
+      "t",
+      "a_long"
+    ],
+    "syllables": [
+      "star"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星星",
+    "emoji": "⭐"
+  },
+  "father": {
+    "ipa": "ˈfɑːðə",
+    "phonemes": [
+      "f",
+      "a_long",
+      "th_v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "fa",
+      "ther"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爸爸",
+    "emoji": "👨"
+  },
+  "park": {
+    "ipa": "pɑːk",
+    "phonemes": [
+      "p",
+      "a_long",
+      "k"
+    ],
+    "syllables": [
+      "park"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "公园",
+    "emoji": "🏞️"
+  },
+  "farm": {
+    "ipa": "fɑːm",
+    "phonemes": [
+      "f",
+      "a_long",
+      "m"
+    ],
+    "syllables": [
+      "farm"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "农场",
+    "emoji": "🚜"
+  },
+  "heart": {
+    "ipa": "hɑːt",
+    "phonemes": [
+      "h",
+      "a_long",
+      "t"
+    ],
+    "syllables": [
+      "heart"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "心",
+    "emoji": "❤️"
+  },
+  "art": {
+    "ipa": "ɑːt",
+    "phonemes": [
+      "a_long",
+      "t"
+    ],
+    "syllables": [
+      "art"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "艺术",
+    "emoji": "🎨"
+  },
+  "four": {
+    "ipa": "fɔː",
+    "phonemes": [
+      "f",
+      "o_long"
+    ],
+    "syllables": [
+      "four"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "四",
+    "emoji": "4️⃣"
+  },
+  "door": {
+    "ipa": "dɔː",
+    "phonemes": [
+      "d",
+      "o_long"
+    ],
+    "syllables": [
+      "door"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "门",
+    "emoji": "🚪"
+  },
+  "ball": {
+    "ipa": "bɔːl",
+    "phonemes": [
+      "b",
+      "o_long",
+      "l"
+    ],
+    "syllables": [
+      "ball"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "球",
+    "emoji": "⚽"
+  },
+  "horse": {
+    "ipa": "hɔːs",
+    "phonemes": [
+      "h",
+      "o_long",
+      "s"
+    ],
+    "syllables": [
+      "horse"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "马",
+    "emoji": "🐴"
+  },
+  "talk": {
+    "ipa": "tɔːk",
+    "phonemes": [
+      "t",
+      "o_long",
+      "k"
+    ],
+    "syllables": [
+      "talk"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "说话",
+    "emoji": "💬"
+  },
+  "wall": {
+    "ipa": "wɔːl",
+    "phonemes": [
+      "w",
+      "o_long",
+      "l"
+    ],
+    "syllables": [
+      "wall"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "墙",
+    "emoji": "🧱"
+  },
+  "law": {
+    "ipa": "lɔː",
+    "phonemes": [
+      "l",
+      "o_long"
+    ],
+    "syllables": [
+      "law"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "法律",
+    "emoji": "⚖️"
+  },
+  "draw": {
+    "ipa": "drɔː",
+    "phonemes": [
+      "dr",
+      "o_long"
+    ],
+    "syllables": [
+      "draw"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "画",
+    "emoji": "🎨"
+  },
+  "autumn": {
+    "ipa": "ˈɔːtəm",
+    "phonemes": [
+      "o_long",
+      "t",
+      "schwa_weak",
+      "m"
+    ],
+    "syllables": [
+      "au",
+      "tumn"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "秋天",
+    "emoji": "🍂"
+  },
+  "food": {
+    "ipa": "fuːd",
+    "phonemes": [
+      "f",
+      "u_long",
+      "d"
+    ],
+    "syllables": [
+      "food"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "食物",
+    "emoji": "🍔"
+  },
+  "moon": {
+    "ipa": "muːn",
+    "phonemes": [
+      "m",
+      "u_long",
+      "n"
+    ],
+    "syllables": [
+      "moon"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "月亮",
+    "emoji": "🌙"
+  },
+  "blue": {
+    "ipa": "bluː",
+    "phonemes": [
+      "b",
+      "l",
+      "u_long"
+    ],
+    "syllables": [
+      "blue"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蓝色",
+    "emoji": "🟦"
+  },
+  "who": {
+    "ipa": "huː",
+    "phonemes": [
+      "h",
+      "u_long"
+    ],
+    "syllables": [
+      "who"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "谁",
+    "emoji": "❓"
+  },
+  "school": {
+    "ipa": "skuːl",
+    "phonemes": [
+      "s",
+      "k",
+      "u_long",
+      "l"
+    ],
+    "syllables": [
+      "school"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "学校",
+    "emoji": "🏫"
+  },
+  "ruler": {
+    "ipa": "ˈruːlə",
+    "phonemes": [
+      "r",
+      "u_long",
+      "l",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ru",
+      "ler"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "尺子",
+    "emoji": "📏"
+  },
+  "juice": {
+    "ipa": "dʒuːs",
+    "phonemes": [
+      "j_dz",
+      "u_long",
+      "s"
+    ],
+    "syllables": [
+      "juice"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "果汁",
+    "emoji": "🧃"
+  },
+  "fruit": {
+    "ipa": "fruːt",
+    "phonemes": [
+      "f",
+      "r",
+      "u_long",
+      "t"
+    ],
+    "syllables": [
+      "fruit"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "水果",
+    "emoji": "🍎"
+  },
+  "two": {
+    "ipa": "tuː",
+    "phonemes": [
+      "t",
+      "u_long"
+    ],
+    "syllables": [
+      "two"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "二",
+    "emoji": "2️⃣"
+  },
+  "girl": {
+    "ipa": "ɡɜːl",
+    "phonemes": [
+      "g",
+      "er_long",
+      "l"
+    ],
+    "syllables": [
+      "girl"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "女孩",
+    "emoji": "👧"
+  },
+  "bird": {
+    "ipa": "bɜːd",
+    "phonemes": [
+      "b",
+      "er_long",
+      "d"
+    ],
+    "syllables": [
+      "bird"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鸟",
+    "emoji": "🐦"
+  },
+  "her": {
+    "ipa": "hɜː",
+    "phonemes": [
+      "h",
+      "er_long"
+    ],
+    "syllables": [
+      "her"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "她的",
+    "emoji": "👩"
+  },
+  "work": {
+    "ipa": "wɜːk",
+    "phonemes": [
+      "w",
+      "er_long",
+      "k"
+    ],
+    "syllables": [
+      "work"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "工作",
+    "emoji": "💼"
+  },
+  "turn": {
+    "ipa": "tɜːn",
+    "phonemes": [
+      "t",
+      "er_long",
+      "n"
+    ],
+    "syllables": [
+      "turn"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "转",
+    "emoji": "🔄"
+  },
+  "nurse": {
+    "ipa": "nɜːs",
+    "phonemes": [
+      "n",
+      "er_long",
+      "s"
+    ],
+    "syllables": [
+      "nurse"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "护士",
+    "emoji": "👩‍⚕️"
+  },
+  "first": {
+    "ipa": "fɜːst",
+    "phonemes": [
+      "f",
+      "er_long",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "first"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "第一",
+    "emoji": "1️⃣"
+  },
+  "earth": {
+    "ipa": "ɜːθ",
+    "phonemes": [
+      "er_long",
+      "th_unv"
+    ],
+    "syllables": [
+      "earth"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "地球",
+    "emoji": "🌍"
+  },
+  "cake": {
+    "ipa": "keɪk",
+    "phonemes": [
+      "k",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "cake"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蛋糕",
+    "emoji": "🎂"
+  },
+  "name": {
+    "ipa": "neɪm",
+    "phonemes": [
+      "n",
+      "ei",
+      "m"
+    ],
+    "syllables": [
+      "name"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "名字",
+    "emoji": "📛"
+  },
+  "day": {
+    "ipa": "deɪ",
+    "phonemes": [
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "日子",
+    "emoji": "🌞"
+  },
+  "eight": {
+    "ipa": "eɪt",
+    "phonemes": [
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "eight"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "八",
+    "emoji": "8️⃣"
+  },
+  "rain": {
+    "ipa": "reɪn",
+    "phonemes": [
+      "r",
+      "ei",
+      "n"
+    ],
+    "syllables": [
+      "rain"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "雨",
+    "emoji": "🌧️"
+  },
+  "play": {
+    "ipa": "pleɪ",
+    "phonemes": [
+      "p",
+      "l",
+      "ei"
+    ],
+    "syllables": [
+      "play"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "玩",
+    "emoji": "🎮"
+  },
+  "make": {
+    "ipa": "meɪk",
+    "phonemes": [
+      "m",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "make"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "制作",
+    "emoji": "🔨"
+  },
+  "late": {
+    "ipa": "leɪt",
+    "phonemes": [
+      "l",
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "late"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "迟到",
+    "emoji": "⏰"
+  },
+  "say": {
+    "ipa": "seɪ",
+    "phonemes": [
+      "s",
+      "ei"
+    ],
+    "syllables": [
+      "say"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "说",
+    "emoji": "💬"
+  },
+  "five": {
+    "ipa": "faɪv",
+    "phonemes": [
+      "f",
+      "ai",
+      "v"
+    ],
+    "syllables": [
+      "five"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "五",
+    "emoji": "5️⃣"
+  },
+  "my": {
+    "ipa": "maɪ",
+    "phonemes": [
+      "m",
+      "ai"
+    ],
+    "syllables": [
+      "my"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "我的",
+    "emoji": "👉"
+  },
+  "bike": {
+    "ipa": "baɪk",
+    "phonemes": [
+      "b",
+      "ai",
+      "k"
+    ],
+    "syllables": [
+      "bike"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "自行车",
+    "emoji": "🚲"
+  },
+  "night": {
+    "ipa": "naɪt",
+    "phonemes": [
+      "n",
+      "ai",
+      "t"
+    ],
+    "syllables": [
+      "night"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "夜晚",
+    "emoji": "🌃"
+  },
+  "high": {
+    "ipa": "haɪ",
+    "phonemes": [
+      "h",
+      "ai"
+    ],
+    "syllables": [
+      "high"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "高",
+    "emoji": "📈"
+  },
+  "light": {
+    "ipa": "laɪt",
+    "phonemes": [
+      "l",
+      "ai",
+      "t"
+    ],
+    "syllables": [
+      "light"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "光",
+    "emoji": "💡"
+  },
+  "rice": {
+    "ipa": "raɪs",
+    "phonemes": [
+      "r",
+      "ai",
+      "s"
+    ],
+    "syllables": [
+      "rice"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "米饭",
+    "emoji": "🍚"
+  },
+  "like": {
+    "ipa": "laɪk",
+    "phonemes": [
+      "l",
+      "ai",
+      "k"
+    ],
+    "syllables": [
+      "like"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "喜欢",
+    "emoji": "👍"
+  },
+  "find": {
+    "ipa": "faɪnd",
+    "phonemes": [
+      "f",
+      "ai",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "find"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "找到",
+    "emoji": "🔍"
+  },
+  "boy": {
+    "ipa": "bɔɪ",
+    "phonemes": [
+      "b",
+      "oi"
+    ],
+    "syllables": [
+      "boy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "男孩",
+    "emoji": "👦"
+  },
+  "toy": {
+    "ipa": "tɔɪ",
+    "phonemes": [
+      "t",
+      "oi"
+    ],
+    "syllables": [
+      "toy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "玩具",
+    "emoji": "🧸"
+  },
+  "coin": {
+    "ipa": "kɔɪn",
+    "phonemes": [
+      "k",
+      "oi",
+      "n"
+    ],
+    "syllables": [
+      "coin"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "硬币",
+    "emoji": "🪙"
+  },
+  "voice": {
+    "ipa": "vɔɪs",
+    "phonemes": [
+      "v",
+      "oi",
+      "s"
+    ],
+    "syllables": [
+      "voice"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "声音",
+    "emoji": "🗣️"
+  },
+  "joy": {
+    "ipa": "dʒɔɪ",
+    "phonemes": [
+      "j_dz",
+      "oi"
+    ],
+    "syllables": [
+      "joy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "快乐",
+    "emoji": "😊"
+  },
+  "oil": {
+    "ipa": "ɔɪl",
+    "phonemes": [
+      "oi",
+      "l"
+    ],
+    "syllables": [
+      "oil"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "油",
+    "emoji": "🛢️"
+  },
+  "point": {
+    "ipa": "pɔɪnt",
+    "phonemes": [
+      "p",
+      "oi",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "point"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "点",
+    "emoji": "👉"
+  },
+  "now": {
+    "ipa": "naʊ",
+    "phonemes": [
+      "n",
+      "au"
+    ],
+    "syllables": [
+      "now"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "现在",
+    "emoji": "⏳"
+  },
+  "house": {
+    "ipa": "haʊs",
+    "phonemes": [
+      "h",
+      "au",
+      "s"
+    ],
+    "syllables": [
+      "house"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "房子",
+    "emoji": "🏠"
+  },
+  "cow": {
+    "ipa": "kaʊ",
+    "phonemes": [
+      "k",
+      "au"
+    ],
+    "syllables": [
+      "cow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "奶牛",
+    "emoji": "🐄"
+  },
+  "mouth": {
+    "ipa": "maʊθ",
+    "phonemes": [
+      "m",
+      "au",
+      "th_unv"
+    ],
+    "syllables": [
+      "mouth"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "嘴",
+    "emoji": "👄"
+  },
+  "out": {
+    "ipa": "aʊt",
+    "phonemes": [
+      "au",
+      "t"
+    ],
+    "syllables": [
+      "out"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "出",
+    "emoji": "🚪"
+  },
+  "how": {
+    "ipa": "haʊ",
+    "phonemes": [
+      "h",
+      "au"
+    ],
+    "syllables": [
+      "how"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "怎样",
+    "emoji": "❓"
+  },
+  "town": {
+    "ipa": "taʊn",
+    "phonemes": [
+      "t",
+      "au",
+      "n"
+    ],
+    "syllables": [
+      "town"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "城镇",
+    "emoji": "🏙️"
+  },
+  "down": {
+    "ipa": "daʊn",
+    "phonemes": [
+      "d",
+      "au",
+      "n"
+    ],
+    "syllables": [
+      "down"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "下",
+    "emoji": "⬇️"
+  },
+  "go": {
+    "ipa": "ɡəʊ",
+    "phonemes": [
+      "g",
+      "ou"
+    ],
+    "syllables": [
+      "go"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "去",
+    "emoji": "🏃"
+  },
+  "no": {
+    "ipa": "nəʊ",
+    "phonemes": [
+      "n",
+      "ou"
+    ],
+    "syllables": [
+      "no"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "不",
+    "emoji": "🙅"
+  },
+  "boat": {
+    "ipa": "bəʊt",
+    "phonemes": [
+      "b",
+      "ou",
+      "t"
+    ],
+    "syllables": [
+      "boat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "小船",
+    "emoji": "⛵"
+  },
+  "phone": {
+    "ipa": "fəʊn",
+    "phonemes": [
+      "f",
+      "ou",
+      "n"
+    ],
+    "syllables": [
+      "phone"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "电话",
+    "emoji": "📱"
+  },
+  "home": {
+    "ipa": "həʊm",
+    "phonemes": [
+      "h",
+      "ou",
+      "m"
+    ],
+    "syllables": [
+      "home"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "家",
+    "emoji": "🏡"
+  },
+  "slow": {
+    "ipa": "sləʊ",
+    "phonemes": [
+      "s",
+      "l",
+      "ou"
+    ],
+    "syllables": [
+      "slow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "慢",
+    "emoji": "🐢"
+  },
+  "nose": {
+    "ipa": "nəʊz",
+    "phonemes": [
+      "n",
+      "ou",
+      "z"
+    ],
+    "syllables": [
+      "nose"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鼻子",
+    "emoji": "👃"
+  },
+  "coat": {
+    "ipa": "kəʊt",
+    "phonemes": [
+      "k",
+      "ou",
+      "t"
+    ],
+    "syllables": [
+      "coat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "外套",
+    "emoji": "🧥"
+  },
+  "road": {
+    "ipa": "rəʊd",
+    "phonemes": [
+      "r",
+      "ou",
+      "d"
+    ],
+    "syllables": [
+      "road"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "路",
+    "emoji": "🛣️"
+  },
+  "ear": {
+    "ipa": "ɪə",
+    "phonemes": [
+      "ie"
+    ],
+    "syllables": [
+      "ear"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "耳朵",
+    "emoji": "👂"
+  },
+  "hear": {
+    "ipa": "hɪə",
+    "phonemes": [
+      "h",
+      "ie"
+    ],
+    "syllables": [
+      "hear"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "听见",
+    "emoji": "👂"
+  },
+  "near": {
+    "ipa": "nɪə",
+    "phonemes": [
+      "n",
+      "ie"
+    ],
+    "syllables": [
+      "near"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "近",
+    "emoji": "📍"
+  },
+  "deer": {
+    "ipa": "dɪə",
+    "phonemes": [
+      "d",
+      "ie"
+    ],
+    "syllables": [
+      "deer"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鹿",
+    "emoji": "🦌"
+  },
+  "beer": {
+    "ipa": "bɪə",
+    "phonemes": [
+      "b",
+      "ie"
+    ],
+    "syllables": [
+      "beer"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "啤酒",
+    "emoji": "🍺"
+  },
+  "here": {
+    "ipa": "hɪə",
+    "phonemes": [
+      "h",
+      "ie"
+    ],
+    "syllables": [
+      "here"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "这里",
+    "emoji": "📍"
+  },
+  "hair": {
+    "ipa": "heə",
+    "phonemes": [
+      "h",
+      "ea"
+    ],
+    "syllables": [
+      "hair"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "头发",
+    "emoji": "💇"
+  },
+  "care": {
+    "ipa": "keə",
+    "phonemes": [
+      "k",
+      "ea"
+    ],
+    "syllables": [
+      "care"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "关心",
+    "emoji": "🤗"
+  },
+  "bear": {
+    "ipa": "beə",
+    "phonemes": [
+      "b",
+      "ea"
+    ],
+    "syllables": [
+      "bear"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "熊",
+    "emoji": "🐻"
+  },
+  "chair": {
+    "ipa": "tʃeə",
+    "phonemes": [
+      "ch",
+      "ea"
+    ],
+    "syllables": [
+      "chair"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "椅子",
+    "emoji": "🪑"
+  },
+  "fair": {
+    "ipa": "feə",
+    "phonemes": [
+      "f",
+      "ea"
+    ],
+    "syllables": [
+      "fair"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "公平",
+    "emoji": "⚖️"
+  },
+  "pair": {
+    "ipa": "peə",
+    "phonemes": [
+      "p",
+      "ea"
+    ],
+    "syllables": [
+      "pair"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "一对",
+    "emoji": "👫"
+  },
+  "pure": {
+    "ipa": "pjʊə",
+    "phonemes": [
+      "p",
+      "j",
+      "ua"
+    ],
+    "syllables": [
+      "pure"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "纯净",
+    "emoji": "💎"
+  },
+  "sure": {
+    "ipa": "ʃʊə",
+    "phonemes": [
+      "sh",
+      "ua"
+    ],
+    "syllables": [
+      "sure"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "确定",
+    "emoji": "✅"
+  },
+  "tour": {
+    "ipa": "tʊə",
+    "phonemes": [
+      "t",
+      "ua"
+    ],
+    "syllables": [
+      "tour"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "旅行",
+    "emoji": "🗺️"
+  },
+  "poor": {
+    "ipa": "pʊə",
+    "phonemes": [
+      "p",
+      "ua"
+    ],
+    "syllables": [
+      "poor"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "穷",
+    "emoji": "💸"
+  },
+  "pink": {
+    "ipa": "pɪŋk",
+    "phonemes": [
+      "p",
+      "i_short",
+      "ng",
+      "k"
+    ],
+    "syllables": [
+      "pink"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "粉色",
+    "emoji": "🩷"
+  },
+  "cab": {
+    "ipa": "kæb",
+    "phonemes": [
+      "k",
+      "ae",
+      "b"
+    ],
+    "syllables": [
+      "cab"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "出租车",
+    "emoji": "🚕"
+  },
+  "bad": {
+    "ipa": "bæd",
+    "phonemes": [
+      "b",
+      "ae",
+      "d"
+    ],
+    "syllables": [
+      "bad"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "坏的",
+    "emoji": "👎"
+  },
+  "kite": {
+    "ipa": "kaɪt",
+    "phonemes": [
+      "k",
+      "ai",
+      "t"
+    ],
+    "syllables": [
+      "kite"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "风筝",
+    "emoji": "🪁"
+  },
+  "leaf": {
+    "ipa": "liːf",
+    "phonemes": [
+      "l",
+      "i_long",
+      "f"
+    ],
+    "syllables": [
+      "leaf"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "叶子",
+    "emoji": "🍃"
+  },
+  "off": {
+    "ipa": "ɒf",
+    "phonemes": [
+      "o_short",
+      "f"
+    ],
+    "syllables": [
+      "off"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "关",
+    "emoji": "🔴"
+  },
+  "van": {
+    "ipa": "væn",
+    "phonemes": [
+      "v",
+      "ae",
+      "n"
+    ],
+    "syllables": [
+      "van"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "面包车",
+    "emoji": "🚐"
+  },
+  "very": {
+    "ipa": "ˈveri",
+    "phonemes": [
+      "v",
+      "e",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "ver",
+      "y"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "非常",
+    "emoji": "✨"
+  },
+  "give": {
+    "ipa": "ɡɪv",
+    "phonemes": [
+      "g",
+      "i_short",
+      "v"
+    ],
+    "syllables": [
+      "give"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "给",
+    "emoji": "🎁"
+  },
+  "yes": {
+    "ipa": "jes",
+    "phonemes": [
+      "j",
+      "e",
+      "s"
+    ],
+    "syllables": [
+      "yes"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "是",
+    "emoji": "✅"
+  },
+  "zoo": {
+    "ipa": "zuː",
+    "phonemes": [
+      "z",
+      "u_long"
+    ],
+    "syllables": [
+      "zoo"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "动物园",
+    "emoji": "🦁"
+  },
+  "zebra": {
+    "ipa": "ˈzebrə",
+    "phonemes": [
+      "z",
+      "e",
+      "b",
+      "r",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ze",
+      "bra"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "斑马",
+    "emoji": "🦓"
+  },
+  "is": {
+    "ipa": "ɪz",
+    "phonemes": [
+      "i_short",
+      "z"
+    ],
+    "syllables": [
+      "is"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "是",
+    "emoji": "="
+  },
+  "eyes": {
+    "ipa": "aɪz",
+    "phonemes": [
+      "ai",
+      "z"
+    ],
+    "syllables": [
+      "eyes"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "眼睛",
+    "emoji": "👀"
+  },
+  "think": {
+    "ipa": "θɪŋk",
+    "phonemes": [
+      "th_unv",
+      "i_short",
+      "ng",
+      "k"
+    ],
+    "syllables": [
+      "think"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "想",
+    "emoji": "💭"
+  },
+  "three": {
+    "ipa": "θriː",
+    "phonemes": [
+      "th_unv",
+      "r",
+      "i_long"
+    ],
+    "syllables": [
+      "three"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "三",
+    "emoji": "3️⃣"
+  },
+  "bath": {
+    "ipa": "bɑːθ",
+    "phonemes": [
+      "b",
+      "a_long",
+      "th_unv"
+    ],
+    "syllables": [
+      "bath"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "洗澡",
+    "emoji": "🛁"
+  },
+  "this": {
+    "ipa": "ðɪs",
+    "phonemes": [
+      "th_v",
+      "i_short",
+      "s"
+    ],
+    "syllables": [
+      "this"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "这个",
+    "emoji": "👉"
+  },
+  "that": {
+    "ipa": "ðæt",
+    "phonemes": [
+      "th_v",
+      "ae",
+      "t"
+    ],
+    "syllables": [
+      "that"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "那个",
+    "emoji": "👉"
+  },
+  "they": {
+    "ipa": "ðeɪ",
+    "phonemes": [
+      "th_v",
+      "ei"
+    ],
+    "syllables": [
+      "they"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "他们",
+    "emoji": "👥"
+  },
+  "she": {
+    "ipa": "ʃiː",
+    "phonemes": [
+      "sh",
+      "i_long"
+    ],
+    "syllables": [
+      "she"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "她",
+    "emoji": "👩"
+  },
+  "wash": {
+    "ipa": "wɒʃ",
+    "phonemes": [
+      "w",
+      "o_short",
+      "sh"
+    ],
+    "syllables": [
+      "wash"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "洗",
+    "emoji": "🧼"
+  },
+  "measure": {
+    "ipa": "ˈmeʒə",
+    "phonemes": [
+      "m",
+      "e",
+      "zh",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "mea",
+      "sure"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "测量",
+    "emoji": "📏"
+  },
+  "usually": {
+    "ipa": "ˈjuːʒuəli",
+    "phonemes": [
+      "j",
+      "u_long",
+      "zh",
+      "u",
+      "schwa_weak",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "u",
+      "su",
+      "al",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "通常",
+    "emoji": "📆"
+  },
+  "vision": {
+    "ipa": "ˈvɪʒən",
+    "phonemes": [
+      "v",
+      "i_short",
+      "zh",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "vi",
+      "sion"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "视野",
+    "emoji": "👁️"
+  },
+  "hi": {
+    "ipa": "haɪ",
+    "phonemes": [
+      "h",
+      "ai"
+    ],
+    "syllables": [
+      "hi"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "你好",
+    "emoji": "👋"
+  },
+  "he": {
+    "ipa": "hiː",
+    "phonemes": [
+      "h",
+      "i_long"
+    ],
+    "syllables": [
+      "he"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "他",
+    "emoji": "👨"
+  },
+  "hello": {
+    "ipa": "həˈləʊ",
+    "phonemes": [
+      "h",
+      "schwa_weak",
+      "l",
+      "ou"
+    ],
+    "syllables": [
+      "hel",
+      "lo"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "你好",
+    "emoji": "👋"
+  },
+  "cheese": {
+    "ipa": "tʃiːz",
+    "phonemes": [
+      "ch",
+      "i_long",
+      "z"
+    ],
+    "syllables": [
+      "cheese"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "奶酪",
+    "emoji": "🧀"
+  },
+  "watch": {
+    "ipa": "wɒtʃ",
+    "phonemes": [
+      "w",
+      "o_short",
+      "ch"
+    ],
+    "syllables": [
+      "watch"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "手表",
+    "emoji": "⌚"
+  },
+  "lunch": {
+    "ipa": "lʌntʃ",
+    "phonemes": [
+      "l",
+      "schwa",
+      "n",
+      "ch"
+    ],
+    "syllables": [
+      "lunch"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "午餐",
+    "emoji": "🥪"
+  },
+  "jump": {
+    "ipa": "dʒʌmp",
+    "phonemes": [
+      "j_dz",
+      "schwa",
+      "m",
+      "p"
+    ],
+    "syllables": [
+      "jump"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "跳",
+    "emoji": "🦘"
+  },
+  "orange": {
+    "ipa": "ˈɒrɪndʒ",
+    "phonemes": [
+      "o_short",
+      "r",
+      "i_short",
+      "n",
+      "j_dz"
+    ],
+    "syllables": [
+      "or",
+      "ange"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "橙子",
+    "emoji": "🍊"
+  },
+  "bridge": {
+    "ipa": "brɪdʒ",
+    "phonemes": [
+      "b",
+      "r",
+      "i_short",
+      "j_dz"
+    ],
+    "syllables": [
+      "bridge"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "桥",
+    "emoji": "🌉"
+  },
+  "train": {
+    "ipa": "treɪn",
+    "phonemes": [
+      "tr",
+      "ei",
+      "n"
+    ],
+    "syllables": [
+      "train"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "火车",
+    "emoji": "🚂"
+  },
+  "try": {
+    "ipa": "traɪ",
+    "phonemes": [
+      "tr",
+      "ai"
+    ],
+    "syllables": [
+      "try"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "尝试",
+    "emoji": "🎯"
+  },
+  "truck": {
+    "ipa": "trʌk",
+    "phonemes": [
+      "tr",
+      "schwa",
+      "k"
+    ],
+    "syllables": [
+      "truck"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "卡车",
+    "emoji": "🚚"
+  },
+  "dry": {
+    "ipa": "draɪ",
+    "phonemes": [
+      "dr",
+      "ai"
+    ],
+    "syllables": [
+      "dry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "干的",
+    "emoji": "🏜️"
+  },
+  "drink": {
+    "ipa": "drɪŋk",
+    "phonemes": [
+      "dr",
+      "i_short",
+      "ng",
+      "k"
+    ],
+    "syllables": [
+      "drink"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "喝",
+    "emoji": "🥤"
+  },
+  "dragon": {
+    "ipa": "ˈdræɡən",
+    "phonemes": [
+      "dr",
+      "ae",
+      "g",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "drag",
+      "on"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "龙",
+    "emoji": "🐉"
+  },
+  "cats": {
+    "ipa": "kæts",
+    "phonemes": [
+      "k",
+      "ae",
+      "ts"
+    ],
+    "syllables": [
+      "cats"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "猫们",
+    "emoji": "🐱"
+  },
+  "hats": {
+    "ipa": "hæts",
+    "phonemes": [
+      "h",
+      "ae",
+      "ts"
+    ],
+    "syllables": [
+      "hats"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "帽子们",
+    "emoji": "🎩"
+  },
+  "boots": {
+    "ipa": "buːts",
+    "phonemes": [
+      "b",
+      "u_long",
+      "ts"
+    ],
+    "syllables": [
+      "boots"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "靴子",
+    "emoji": "👢"
+  },
+  "birds": {
+    "ipa": "bɜːdz",
+    "phonemes": [
+      "b",
+      "er_long",
+      "dz"
+    ],
+    "syllables": [
+      "birds"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鸟们",
+    "emoji": "🐦"
+  },
+  "beds": {
+    "ipa": "bedz",
+    "phonemes": [
+      "b",
+      "e",
+      "dz"
+    ],
+    "syllables": [
+      "beds"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "床们",
+    "emoji": "🛏️"
+  },
+  "kids": {
+    "ipa": "kɪdz",
+    "phonemes": [
+      "k",
+      "i_short",
+      "dz"
+    ],
+    "syllables": [
+      "kids"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "孩子们",
+    "emoji": "🧒"
+  },
+  "words": {
+    "ipa": "wɜːdz",
+    "phonemes": [
+      "w",
+      "er_long",
+      "dz"
+    ],
+    "syllables": [
+      "words"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "词语们",
+    "emoji": "📝"
+  },
+  "mum": {
+    "ipa": "mʌm",
+    "phonemes": [
+      "m",
+      "schwa",
+      "m"
+    ],
+    "syllables": [
+      "mum"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "妈妈",
+    "emoji": "👩"
+  },
+  "him": {
+    "ipa": "hɪm",
+    "phonemes": [
+      "h",
+      "i_short",
+      "m"
+    ],
+    "syllables": [
+      "him"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "他",
+    "emoji": "👦"
+  },
+  "nine": {
+    "ipa": "naɪn",
+    "phonemes": [
+      "n",
+      "ai",
+      "n"
+    ],
+    "syllables": [
+      "nine"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "九",
+    "emoji": "9️⃣"
+  },
+  "sing": {
+    "ipa": "sɪŋ",
+    "phonemes": [
+      "s",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "sing"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "唱歌",
+    "emoji": "🎤"
+  },
+  "king": {
+    "ipa": "kɪŋ",
+    "phonemes": [
+      "k",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "king"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "国王",
+    "emoji": "👑"
+  },
+  "long": {
+    "ipa": "lɒŋ",
+    "phonemes": [
+      "l",
+      "o_short",
+      "ng"
+    ],
+    "syllables": [
+      "long"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "长",
+    "emoji": "📏"
+  },
+  "morning": {
+    "ipa": "ˈmɔːnɪŋ",
+    "phonemes": [
+      "m",
+      "o_long",
+      "n",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "mor",
+      "ning"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "早晨",
+    "emoji": "🌅"
+  },
+  "lion": {
+    "ipa": "ˈlaɪən",
+    "phonemes": [
+      "l",
+      "ai",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "li",
+      "on"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "狮子",
+    "emoji": "🦁"
+  },
+  "rabbit": {
+    "ipa": "ˈræbɪt",
+    "phonemes": [
+      "r",
+      "ae",
+      "b",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "rab",
+      "bit"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "兔子",
+    "emoji": "🐰"
+  },
+  "carrot": {
+    "ipa": "ˈkærət",
+    "phonemes": [
+      "k",
+      "ae",
+      "r",
+      "schwa_weak",
+      "t"
+    ],
+    "syllables": [
+      "car",
+      "rot"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "胡萝卜",
+    "emoji": "🥕"
+  },
+  "yellow": {
+    "ipa": "ˈjeləʊ",
+    "phonemes": [
+      "j",
+      "e",
+      "l",
+      "ou"
+    ],
+    "syllables": [
+      "yel",
+      "low"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "黄色",
+    "emoji": "🟡"
+  },
+  "you": {
+    "ipa": "juː",
+    "phonemes": [
+      "j",
+      "u_long"
+    ],
+    "syllables": [
+      "you"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "你",
+    "emoji": "👉"
+  },
+  "year": {
+    "ipa": "jɪə",
+    "phonemes": [
+      "j",
+      "ie"
+    ],
+    "syllables": [
+      "year"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "年",
+    "emoji": "📅"
+  },
+  "we": {
+    "ipa": "wiː",
+    "phonemes": [
+      "w",
+      "i_long"
+    ],
+    "syllables": [
+      "we"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "我们",
+    "emoji": "👥"
+  },
+  "window": {
+    "ipa": "ˈwɪndəʊ",
+    "phonemes": [
+      "w",
+      "i_short",
+      "n",
+      "d",
+      "ou"
+    ],
+    "syllables": [
+      "win",
+      "dow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "窗户",
+    "emoji": "🪟"
+  },
+  "egg": {
+    "ipa": "eɡ",
+    "phonemes": [
+      "e",
+      "g"
+    ],
+    "syllables": [
+      "egg"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鸡蛋",
+    "emoji": "🥚"
+  },
+  "gem": {
+    "ipa": "dʒem",
+    "phonemes": [
+      "j_dz",
+      "e",
+      "m"
+    ],
+    "syllables": [
+      "gem"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "宝石",
+    "emoji": "💎"
+  },
+  "gym": {
+    "ipa": "dʒɪm",
+    "phonemes": [
+      "j_dz",
+      "i_short",
+      "m"
+    ],
+    "syllables": [
+      "gym"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "体育馆",
+    "emoji": "🏋️"
+  },
+  "photo": {
+    "ipa": "ˈfəʊtəʊ",
+    "phonemes": [
+      "f",
+      "ou",
+      "t",
+      "ou"
+    ],
+    "syllables": [
+      "pho",
+      "to"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "照片",
+    "emoji": "📷"
+  },
+  "knee": {
+    "ipa": "niː",
+    "phonemes": [
+      "n",
+      "i_long"
+    ],
+    "syllables": [
+      "knee"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "膝盖",
+    "emoji": "🦵"
+  },
+  "knife": {
+    "ipa": "naɪf",
+    "phonemes": [
+      "n",
+      "ai",
+      "f"
+    ],
+    "syllables": [
+      "knife"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "刀",
+    "emoji": "🔪"
+  },
+  "write": {
+    "ipa": "raɪt",
+    "phonemes": [
+      "r",
+      "ai",
+      "t"
+    ],
+    "syllables": [
+      "write"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "写",
+    "emoji": "✍️"
+  },
+  "wrong": {
+    "ipa": "rɒŋ",
+    "phonemes": [
+      "r",
+      "o_short",
+      "ng"
+    ],
+    "syllables": [
+      "wrong"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "错",
+    "emoji": "❌"
+  },
+  "student": {
+    "ipa": "ˈstjuːdənt",
+    "phonemes": [
+      "s",
+      "t",
+      "j",
+      "u_long",
+      "d",
+      "schwa_weak",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "stu",
+      "dent"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "学生",
+    "emoji": "🧑‍🎓"
+  },
+  "pencil": {
+    "ipa": "ˈpensl",
+    "phonemes": [
+      "p",
+      "e",
+      "n",
+      "s",
+      "l"
+    ],
+    "syllables": [
+      "pen",
+      "cil"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "铅笔",
+    "emoji": "✏️"
+  },
+  "eraser": {
+    "ipa": "ɪˈreɪzə",
+    "phonemes": [
+      "i_short",
+      "r",
+      "ei",
+      "z",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "e",
+      "ra",
+      "ser"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "橡皮",
+    "emoji": "🧽"
+  },
+  "desk": {
+    "ipa": "desk",
+    "phonemes": [
+      "d",
+      "e",
+      "s",
+      "k"
+    ],
+    "syllables": [
+      "desk"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "课桌",
+    "emoji": "🪑"
+  },
+  "classroom": {
+    "ipa": "ˈklɑːsruːm",
+    "phonemes": [
+      "k",
+      "l",
+      "a_long",
+      "s",
+      "r",
+      "u_long",
+      "m"
+    ],
+    "syllables": [
+      "class",
+      "room"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "教室",
+    "emoji": "🏫"
+  },
+  "homework": {
+    "ipa": "ˈhəʊmwɜːk",
+    "phonemes": [
+      "h",
+      "ou",
+      "m",
+      "w",
+      "er_long",
+      "k"
+    ],
+    "syllables": [
+      "home",
+      "work"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "作业",
+    "emoji": "📝"
+  },
+  "exam": {
+    "ipa": "ɪɡˈzæm",
+    "phonemes": [
+      "i_short",
+      "g",
+      "z",
+      "ae",
+      "m"
+    ],
+    "syllables": [
+      "ex",
+      "am"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "考试",
+    "emoji": "📋"
+  },
+  "lesson": {
+    "ipa": "ˈlesn",
+    "phonemes": [
+      "l",
+      "e",
+      "s",
+      "n"
+    ],
+    "syllables": [
+      "les",
+      "son"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "课",
+    "emoji": "📖"
+  },
+  "question": {
+    "ipa": "ˈkwestʃən",
+    "phonemes": [
+      "k",
+      "w",
+      "e",
+      "s",
+      "ch",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "ques",
+      "tion"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "问题",
+    "emoji": "❓"
+  },
+  "answer": {
+    "ipa": "ˈɑːnsə",
+    "phonemes": [
+      "a_long",
+      "n",
+      "s",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "an",
+      "swer"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "回答",
+    "emoji": "💬"
+  },
+  "spell": {
+    "ipa": "spel",
+    "phonemes": [
+      "s",
+      "p",
+      "e",
+      "l"
+    ],
+    "syllables": [
+      "spell"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "拼写",
+    "emoji": "🔤"
+  },
+  "learn": {
+    "ipa": "lɜːn",
+    "phonemes": [
+      "l",
+      "er_long",
+      "n"
+    ],
+    "syllables": [
+      "learn"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "学习",
+    "emoji": "📚"
+  },
+  "kitchen": {
+    "ipa": "ˈkɪtʃɪn",
+    "phonemes": [
+      "k",
+      "i_short",
+      "ch",
+      "i_short",
+      "n"
+    ],
+    "syllables": [
+      "kit",
+      "chen"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "厨房",
+    "emoji": "🍳"
+  },
+  "bedroom": {
+    "ipa": "ˈbedruːm",
+    "phonemes": [
+      "b",
+      "e",
+      "d",
+      "r",
+      "u_long",
+      "m"
+    ],
+    "syllables": [
+      "bed",
+      "room"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "卧室",
+    "emoji": "🛏️"
+  },
+  "garden": {
+    "ipa": "ˈɡɑːdn",
+    "phonemes": [
+      "g",
+      "a_long",
+      "d",
+      "n"
+    ],
+    "syllables": [
+      "gar",
+      "den"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "花园",
+    "emoji": "🌻"
+  },
+  "floor": {
+    "ipa": "flɔː",
+    "phonemes": [
+      "f",
+      "l",
+      "o_long"
+    ],
+    "syllables": [
+      "floor"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "地板",
+    "emoji": "🏠"
+  },
+  "table": {
+    "ipa": "ˈteɪbl",
+    "phonemes": [
+      "t",
+      "ei",
+      "b",
+      "l"
+    ],
+    "syllables": [
+      "ta",
+      "ble"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "桌子",
+    "emoji": "🪑"
+  },
+  "mirror": {
+    "ipa": "ˈmɪrə",
+    "phonemes": [
+      "m",
+      "i_short",
+      "r",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "mir",
+      "ror"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "镜子",
+    "emoji": "🪞"
+  },
+  "breakfast": {
+    "ipa": "ˈbrekfəst",
+    "phonemes": [
+      "b",
+      "r",
+      "e",
+      "k",
+      "f",
+      "schwa_weak",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "break",
+      "fast"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "早餐",
+    "emoji": "🥞"
+  },
+  "dinner": {
+    "ipa": "ˈdɪnə",
+    "phonemes": [
+      "d",
+      "i_short",
+      "n",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "din",
+      "ner"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "晚餐",
+    "emoji": "🍽️"
+  },
+  "clean": {
+    "ipa": "kliːn",
+    "phonemes": [
+      "k",
+      "l",
+      "i_long",
+      "n"
+    ],
+    "syllables": [
+      "clean"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "打扫",
+    "emoji": "🧹"
+  },
+  "sleep": {
+    "ipa": "sliːp",
+    "phonemes": [
+      "s",
+      "l",
+      "i_long",
+      "p"
+    ],
+    "syllables": [
+      "sleep"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "睡觉",
+    "emoji": "😴"
+  },
+  "wake": {
+    "ipa": "weɪk",
+    "phonemes": [
+      "w",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "wake"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "醒来",
+    "emoji": "⏰"
+  },
+  "family": {
+    "ipa": "ˈfæməli",
+    "phonemes": [
+      "f",
+      "ae",
+      "m",
+      "schwa_weak",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "fa",
+      "mi",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "家庭",
+    "emoji": "👨‍👩‍👧"
+  },
+  "brother": {
+    "ipa": "ˈbrʌðə",
+    "phonemes": [
+      "b",
+      "r",
+      "schwa",
+      "th_v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "bro",
+      "ther"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "兄弟",
+    "emoji": "👦"
+  },
+  "sister": {
+    "ipa": "ˈsɪstə",
+    "phonemes": [
+      "s",
+      "i_short",
+      "s",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "sis",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "姐妹",
+    "emoji": "👧"
+  },
+  "grandma": {
+    "ipa": "ˈɡrænmɑː",
+    "phonemes": [
+      "g",
+      "r",
+      "ae",
+      "n",
+      "a_long"
+    ],
+    "syllables": [
+      "grand",
+      "ma"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "奶奶",
+    "emoji": "👵"
+  },
+  "grandpa": {
+    "ipa": "ˈɡrænpɑː",
+    "phonemes": [
+      "g",
+      "r",
+      "ae",
+      "n",
+      "p",
+      "a_long"
+    ],
+    "syllables": [
+      "grand",
+      "pa"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爷爷",
+    "emoji": "👴"
+  },
+  "market": {
+    "ipa": "ˈmɑːkɪt",
+    "phonemes": [
+      "m",
+      "a_long",
+      "k",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "mar",
+      "ket"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "市场",
+    "emoji": "🏪"
+  },
+  "supermarket": {
+    "ipa": "ˈsuːpəmɑːkɪt",
+    "phonemes": [
+      "s",
+      "u_long",
+      "p",
+      "schwa_weak",
+      "m",
+      "a_long",
+      "k",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "su",
+      "per",
+      "mar",
+      "ket"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "超市",
+    "emoji": "🛒"
+  },
+  "price": {
+    "ipa": "praɪs",
+    "phonemes": [
+      "p",
+      "r",
+      "ai",
+      "s"
+    ],
+    "syllables": [
+      "price"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "价格",
+    "emoji": "💰"
+  },
+  "cheap": {
+    "ipa": "tʃiːp",
+    "phonemes": [
+      "ch",
+      "i_long",
+      "p"
+    ],
+    "syllables": [
+      "cheap"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "便宜",
+    "emoji": "🏷️"
+  },
+  "money": {
+    "ipa": "ˈmʌni",
+    "phonemes": [
+      "m",
+      "schwa",
+      "n",
+      "i_short"
+    ],
+    "syllables": [
+      "mo",
+      "ney"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "钱",
+    "emoji": "💵"
+  },
+  "buy": {
+    "ipa": "baɪ",
+    "phonemes": [
+      "b",
+      "ai"
+    ],
+    "syllables": [
+      "buy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "买",
+    "emoji": "🛒"
+  },
+  "pay": {
+    "ipa": "peɪ",
+    "phonemes": [
+      "p",
+      "ei"
+    ],
+    "syllables": [
+      "pay"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "付款",
+    "emoji": "💳"
+  },
+  "size": {
+    "ipa": "saɪz",
+    "phonemes": [
+      "s",
+      "ai",
+      "z"
+    ],
+    "syllables": [
+      "size"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "尺码",
+    "emoji": "📐"
+  },
+  "color": {
+    "ipa": "ˈkʌlə",
+    "phonemes": [
+      "k",
+      "schwa",
+      "l",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "co",
+      "lor"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "颜色",
+    "emoji": "🎨"
+  },
+  "white": {
+    "ipa": "waɪt",
+    "phonemes": [
+      "w",
+      "ai",
+      "t"
+    ],
+    "syllables": [
+      "white"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "白色",
+    "emoji": "⬜"
+  },
+  "black": {
+    "ipa": "blæk",
+    "phonemes": [
+      "b",
+      "l",
+      "ae",
+      "k"
+    ],
+    "syllables": [
+      "black"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "黑色",
+    "emoji": "⬛"
+  },
+  "flower": {
+    "ipa": "ˈflaʊə",
+    "phonemes": [
+      "f",
+      "l",
+      "au",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "flow",
+      "er"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "花",
+    "emoji": "🌸"
+  },
+  "butterfly": {
+    "ipa": "ˈbʌtəflaɪ",
+    "phonemes": [
+      "b",
+      "schwa",
+      "t",
+      "schwa_weak",
+      "f",
+      "l",
+      "ai"
+    ],
+    "syllables": [
+      "but",
+      "ter",
+      "fly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蝴蝶",
+    "emoji": "🦋"
+  },
+  "picnic": {
+    "ipa": "ˈpɪknɪk",
+    "phonemes": [
+      "p",
+      "i_short",
+      "k",
+      "n",
+      "i_short",
+      "k"
+    ],
+    "syllables": [
+      "pic",
+      "nic"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "野餐",
+    "emoji": "🧺"
+  },
+  "climb": {
+    "ipa": "klaɪm",
+    "phonemes": [
+      "k",
+      "l",
+      "ai",
+      "m"
+    ],
+    "syllables": [
+      "climb"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爬",
+    "emoji": "🧗"
+  },
+  "mountain": {
+    "ipa": "ˈmaʊntɪn",
+    "phonemes": [
+      "m",
+      "au",
+      "n",
+      "t",
+      "i_short",
+      "n"
+    ],
+    "syllables": [
+      "moun",
+      "tain"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "山",
+    "emoji": "⛰️"
+  },
+  "river": {
+    "ipa": "ˈrɪvə",
+    "phonemes": [
+      "r",
+      "i_short",
+      "v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ri",
+      "ver"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "河",
+    "emoji": "🏞️"
+  },
+  "lake": {
+    "ipa": "leɪk",
+    "phonemes": [
+      "l",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "lake"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "湖",
+    "emoji": "🏞️"
+  },
+  "spring": {
+    "ipa": "sprɪŋ",
+    "phonemes": [
+      "s",
+      "p",
+      "r",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "spring"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "春天",
+    "emoji": "🌷"
+  },
+  "summer": {
+    "ipa": "ˈsʌmə",
+    "phonemes": [
+      "s",
+      "schwa",
+      "m",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "sum",
+      "mer"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "夏天",
+    "emoji": "☀️"
+  },
+  "winter": {
+    "ipa": "ˈwɪntə",
+    "phonemes": [
+      "w",
+      "i_short",
+      "n",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "win",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "冬天",
+    "emoji": "❄️"
+  },
+  "snow": {
+    "ipa": "snəʊ",
+    "phonemes": [
+      "s",
+      "n",
+      "ou"
+    ],
+    "syllables": [
+      "snow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "下雪",
+    "emoji": "❄️"
+  },
+  "wind": {
+    "ipa": "wɪnd",
+    "phonemes": [
+      "w",
+      "i_short",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "wind"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "风",
+    "emoji": "💨"
+  },
+  "cloud": {
+    "ipa": "klaʊd",
+    "phonemes": [
+      "k",
+      "l",
+      "au",
+      "d"
+    ],
+    "syllables": [
+      "cloud"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "云",
+    "emoji": "☁️"
+  },
+  "rainbow": {
+    "ipa": "ˈreɪnbəʊ",
+    "phonemes": [
+      "r",
+      "ei",
+      "n",
+      "b",
+      "ou"
+    ],
+    "syllables": [
+      "rain",
+      "bow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "彩虹",
+    "emoji": "🌈"
+  },
+  "bread": {
+    "ipa": "bred",
+    "phonemes": [
+      "b",
+      "r",
+      "e",
+      "d"
+    ],
+    "syllables": [
+      "bread"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "面包",
+    "emoji": "🍞"
+  },
+  "chicken": {
+    "ipa": "ˈtʃɪkɪn",
+    "phonemes": [
+      "ch",
+      "i_short",
+      "k",
+      "i_short",
+      "n"
+    ],
+    "syllables": [
+      "chic",
+      "ken"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鸡肉",
+    "emoji": "🍗"
+  },
+  "noodle": {
+    "ipa": "ˈnuːdl",
+    "phonemes": [
+      "n",
+      "u_long",
+      "d",
+      "l"
+    ],
+    "syllables": [
+      "noo",
+      "dle"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "面条",
+    "emoji": "🍜"
+  },
+  "candy": {
+    "ipa": "ˈkændi",
+    "phonemes": [
+      "k",
+      "ae",
+      "n",
+      "d",
+      "i_short"
+    ],
+    "syllables": [
+      "can",
+      "dy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "糖果",
+    "emoji": "🍬"
+  },
+  "cookie": {
+    "ipa": "ˈkʊki",
+    "phonemes": [
+      "k",
+      "u_short",
+      "k",
+      "i_short"
+    ],
+    "syllables": [
+      "coo",
+      "kie"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "饼干",
+    "emoji": "🍪"
+  },
+  "soup": {
+    "ipa": "suːp",
+    "phonemes": [
+      "s",
+      "u_long",
+      "p"
+    ],
+    "syllables": [
+      "soup"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "汤",
+    "emoji": "🍲"
+  },
+  "pizza": {
+    "ipa": "ˈpiːtsə",
+    "phonemes": [
+      "p",
+      "i_long",
+      "ts",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "piz",
+      "za"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "披萨",
+    "emoji": "🍕"
+  },
+  "sandwich": {
+    "ipa": "ˈsænwɪtʃ",
+    "phonemes": [
+      "s",
+      "ae",
+      "n",
+      "w",
+      "i_short",
+      "ch"
+    ],
+    "syllables": [
+      "sand",
+      "wich"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "三明治",
+    "emoji": "🥪"
+  },
+  "ice cream": {
+    "ipa": "ˈaɪs kriːm",
+    "phonemes": [
+      "ai",
+      "s",
+      "k",
+      "r",
+      "i_long",
+      "m"
+    ],
+    "syllables": [
+      "ice",
+      "cream"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "冰淇淋",
+    "emoji": "🍦"
+  },
+  "plane": {
+    "ipa": "pleɪn",
+    "phonemes": [
+      "p",
+      "l",
+      "ei",
+      "n"
+    ],
+    "syllables": [
+      "plane"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "飞机",
+    "emoji": "✈️"
+  },
+  "taxi": {
+    "ipa": "ˈtæksi",
+    "phonemes": [
+      "t",
+      "ae",
+      "k",
+      "s",
+      "i_short"
+    ],
+    "syllables": [
+      "tax",
+      "i"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "出租车",
+    "emoji": "🚕"
+  },
+  "station": {
+    "ipa": "ˈsteɪʃən",
+    "phonemes": [
+      "s",
+      "t",
+      "ei",
+      "sh",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "sta",
+      "tion"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "车站",
+    "emoji": "🚉"
+  },
+  "airport": {
+    "ipa": "ˈeəpɔːt",
+    "phonemes": [
+      "ea",
+      "p",
+      "o_long",
+      "t"
+    ],
+    "syllables": [
+      "air",
+      "port"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "机场",
+    "emoji": "✈️"
+  },
+  "ticket": {
+    "ipa": "ˈtɪkɪt",
+    "phonemes": [
+      "t",
+      "i_short",
+      "k",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "tic",
+      "ket"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "票",
+    "emoji": "🎫"
+  },
+  "travel": {
+    "ipa": "ˈtrævl",
+    "phonemes": [
+      "tr",
+      "ae",
+      "v",
+      "l"
+    ],
+    "syllables": [
+      "tra",
+      "vel"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "旅行",
+    "emoji": "🧳"
+  },
+  "monkey": {
+    "ipa": "ˈmʌŋki",
+    "phonemes": [
+      "m",
+      "schwa",
+      "ng",
+      "k",
+      "i_short"
+    ],
+    "syllables": [
+      "mon",
+      "key"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "猴子",
+    "emoji": "🐵"
+  },
+  "elephant": {
+    "ipa": "ˈelɪfənt",
+    "phonemes": [
+      "e",
+      "l",
+      "i_short",
+      "f",
+      "schwa_weak",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "e",
+      "le",
+      "phant"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "大象",
+    "emoji": "🐘"
+  },
+  "tiger": {
+    "ipa": "ˈtaɪɡə",
+    "phonemes": [
+      "t",
+      "ai",
+      "g",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ti",
+      "ger"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "老虎",
+    "emoji": "🐯"
+  },
+  "snake": {
+    "ipa": "sneɪk",
+    "phonemes": [
+      "s",
+      "n",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "snake"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蛇",
+    "emoji": "🐍"
+  },
+  "bee": {
+    "ipa": "biː",
+    "phonemes": [
+      "b",
+      "i_long"
+    ],
+    "syllables": [
+      "bee"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蜜蜂",
+    "emoji": "🐝"
+  },
+  "ant": {
+    "ipa": "ænt",
+    "phonemes": [
+      "ae",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "ant"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "蚂蚁",
+    "emoji": "🐜"
+  },
+  "shirt": {
+    "ipa": "ʃɜːt",
+    "phonemes": [
+      "sh",
+      "er_long",
+      "t"
+    ],
+    "syllables": [
+      "shirt"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "衬衫",
+    "emoji": "👔"
+  },
+  "dress": {
+    "ipa": "dres",
+    "phonemes": [
+      "d",
+      "r",
+      "e",
+      "s"
+    ],
+    "syllables": [
+      "dress"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "连衣裙",
+    "emoji": "👗"
+  },
+  "shoe": {
+    "ipa": "ʃuː",
+    "phonemes": [
+      "sh",
+      "u_long"
+    ],
+    "syllables": [
+      "shoe"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "鞋子",
+    "emoji": "👟"
+  },
+  "skirt": {
+    "ipa": "skɜːt",
+    "phonemes": [
+      "s",
+      "k",
+      "er_long",
+      "t"
+    ],
+    "syllables": [
+      "skirt"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "裙子",
+    "emoji": "👗"
+  },
+  "trousers": {
+    "ipa": "ˈtraʊzəz",
+    "phonemes": [
+      "tr",
+      "au",
+      "z",
+      "schwa_weak",
+      "z"
+    ],
+    "syllables": [
+      "trou",
+      "sers"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "裤子",
+    "emoji": "👖"
+  },
+  "jacket": {
+    "ipa": "ˈdʒækɪt",
+    "phonemes": [
+      "j_dz",
+      "ae",
+      "k",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "jac",
+      "ket"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "夹克",
+    "emoji": "🧥"
+  },
+  "scarf": {
+    "ipa": "skɑːf",
+    "phonemes": [
+      "s",
+      "k",
+      "a_long",
+      "f"
+    ],
+    "syllables": [
+      "scarf"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "围巾",
+    "emoji": "🧣"
+  },
+  "eye": {
+    "ipa": "aɪ",
+    "phonemes": [
+      "ai"
+    ],
+    "syllables": [
+      "eye"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "眼睛",
+    "emoji": "👁️"
+  },
+  "hand": {
+    "ipa": "hænd",
+    "phonemes": [
+      "h",
+      "ae",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "hand"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "手",
+    "emoji": "✋"
+  },
+  "arm": {
+    "ipa": "ɑːm",
+    "phonemes": [
+      "a_long",
+      "m"
+    ],
+    "syllables": [
+      "arm"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "手臂",
+    "emoji": "💪"
+  },
+  "face": {
+    "ipa": "feɪs",
+    "phonemes": [
+      "f",
+      "ei",
+      "s"
+    ],
+    "syllables": [
+      "face"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "脸",
+    "emoji": "😊"
+  },
+  "tooth": {
+    "ipa": "tuːθ",
+    "phonemes": [
+      "t",
+      "u_long",
+      "th_unv"
+    ],
+    "syllables": [
+      "tooth"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "牙齿",
+    "emoji": "🦷"
+  },
+  "finger": {
+    "ipa": "ˈfɪŋɡə",
+    "phonemes": [
+      "f",
+      "i_short",
+      "ng",
+      "g",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "fin",
+      "ger"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "手指",
+    "emoji": "👆"
+  },
+  "back": {
+    "ipa": "bæk",
+    "phonemes": [
+      "b",
+      "ae",
+      "k"
+    ],
+    "syllables": [
+      "back"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "背",
+    "emoji": "🔙"
+  },
+  "walk": {
+    "ipa": "wɔːk",
+    "phonemes": [
+      "w",
+      "o_long",
+      "k"
+    ],
+    "syllables": [
+      "walk"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "走路",
+    "emoji": "🚶"
+  },
+  "fly": {
+    "ipa": "flaɪ",
+    "phonemes": [
+      "f",
+      "l",
+      "ai"
+    ],
+    "syllables": [
+      "fly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "飞",
+    "emoji": "✈️"
+  },
+  "dance": {
+    "ipa": "dɑːns",
+    "phonemes": [
+      "d",
+      "a_long",
+      "n",
+      "s"
+    ],
+    "syllables": [
+      "dance"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "跳舞",
+    "emoji": "💃"
+  },
+  "eat": {
+    "ipa": "iːt",
+    "phonemes": [
+      "i_long",
+      "t"
+    ],
+    "syllables": [
+      "eat"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "吃",
+    "emoji": "🍴"
+  },
+  "laugh": {
+    "ipa": "lɑːf",
+    "phonemes": [
+      "l",
+      "a_long",
+      "f"
+    ],
+    "syllables": [
+      "laugh"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "笑",
+    "emoji": "😂"
+  },
+  "cry": {
+    "ipa": "kraɪ",
+    "phonemes": [
+      "k",
+      "r",
+      "ai"
+    ],
+    "syllables": [
+      "cry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "哭",
+    "emoji": "😢"
+  },
+  "listen": {
+    "ipa": "ˈlɪsn",
+    "phonemes": [
+      "l",
+      "i_short",
+      "s",
+      "n"
+    ],
+    "syllables": [
+      "lis",
+      "ten"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "听",
+    "emoji": "👂"
+  },
+  "smile": {
+    "ipa": "smaɪl",
+    "phonemes": [
+      "s",
+      "m",
+      "ai",
+      "l"
+    ],
+    "syllables": [
+      "smile"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "微笑",
+    "emoji": "😊"
+  },
+  "open": {
+    "ipa": "ˈəʊpən",
+    "phonemes": [
+      "ou",
+      "p",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "o",
+      "pen"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "打开",
+    "emoji": "📂"
+  },
+  "close": {
+    "ipa": "kləʊz",
+    "phonemes": [
+      "k",
+      "l",
+      "ou",
+      "z"
+    ],
+    "syllables": [
+      "close"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "关闭",
+    "emoji": "📁"
+  },
+  "take": {
+    "ipa": "teɪk",
+    "phonemes": [
+      "t",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "take"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "拿",
+    "emoji": "🤲"
+  },
+  "help": {
+    "ipa": "help",
+    "phonemes": [
+      "h",
+      "e",
+      "l",
+      "p"
+    ],
+    "syllables": [
+      "help"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "帮助",
+    "emoji": "🆘"
+  },
+  "know": {
+    "ipa": "nəʊ",
+    "phonemes": [
+      "n",
+      "ou"
+    ],
+    "syllables": [
+      "know"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "知道",
+    "emoji": "💡"
+  },
+  "wait": {
+    "ipa": "weɪt",
+    "phonemes": [
+      "w",
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "wait"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "等待",
+    "emoji": "⏳"
+  },
+  "today": {
+    "ipa": "təˈdeɪ",
+    "phonemes": [
+      "t",
+      "schwa_weak",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "to",
+      "day"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "今天",
+    "emoji": "📅"
+  },
+  "tomorrow": {
+    "ipa": "təˈmɒrəʊ",
+    "phonemes": [
+      "t",
+      "schwa_weak",
+      "m",
+      "o_short",
+      "r",
+      "ou"
+    ],
+    "syllables": [
+      "to",
+      "mor",
+      "row"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "明天",
+    "emoji": "📆"
+  },
+  "week": {
+    "ipa": "wiːk",
+    "phonemes": [
+      "w",
+      "i_long",
+      "k"
+    ],
+    "syllables": [
+      "week"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "周",
+    "emoji": "📅"
+  },
+  "month": {
+    "ipa": "mʌnθ",
+    "phonemes": [
+      "m",
+      "schwa",
+      "n",
+      "th_unv"
+    ],
+    "syllables": [
+      "month"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "月",
+    "emoji": "📅"
+  },
+  "birthday": {
+    "ipa": "ˈbɜːθdeɪ",
+    "phonemes": [
+      "b",
+      "er_long",
+      "th_unv",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "birth",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "生日",
+    "emoji": "🎂"
+  },
+  "holiday": {
+    "ipa": "ˈhɒlədeɪ",
+    "phonemes": [
+      "h",
+      "o_short",
+      "l",
+      "schwa_weak",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "ho",
+      "li",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "假日",
+    "emoji": "🎉"
+  },
+  "can": {
+    "ipa": "kæn",
+    "phonemes": [
+      "k",
+      "ae",
+      "n"
+    ],
+    "syllables": [
+      "can"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "能",
+    "emoji": "💪"
+  },
+  "hop": {
+    "ipa": "hɒp",
+    "phonemes": [
+      "h",
+      "o_short",
+      "p"
+    ],
+    "syllables": [
+      "hop"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "单脚跳",
+    "emoji": "🐰"
+  },
+  "skip": {
+    "ipa": "skɪp",
+    "phonemes": [
+      "s",
+      "k",
+      "i_short",
+      "p"
+    ],
+    "syllables": [
+      "skip"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "跳绳",
+    "emoji": "🏃"
+  },
+  "throw": {
+    "ipa": "θrəʊ",
+    "phonemes": [
+      "th_unv",
+      "r",
+      "ou"
+    ],
+    "syllables": [
+      "throw"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "扔",
+    "emoji": "🤾"
+  },
+  "catch": {
+    "ipa": "kætʃ",
+    "phonemes": [
+      "k",
+      "ae",
+      "ch"
+    ],
+    "syllables": [
+      "catch"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "接住",
+    "emoji": "🤲"
+  },
+  "kick": {
+    "ipa": "kɪk",
+    "phonemes": [
+      "k",
+      "i_short",
+      "k"
+    ],
+    "syllables": [
+      "kick"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "踢",
+    "emoji": "🦶"
+  },
+  "fast": {
+    "ipa": "fɑːst",
+    "phonemes": [
+      "f",
+      "a_long",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "fast"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "快地",
+    "emoji": "⚡"
+  },
+  "well": {
+    "ipa": "wel",
+    "phonemes": [
+      "w",
+      "e",
+      "l"
+    ],
+    "syllables": [
+      "well"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "好地",
+    "emoji": "👍"
+  },
+  "football": {
+    "ipa": "ˈfʊtbɔːl",
+    "phonemes": [
+      "f",
+      "u_short",
+      "t",
+      "b",
+      "o_long",
+      "l"
+    ],
+    "syllables": [
+      "foot",
+      "ball"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "足球",
+    "emoji": "⚽"
+  },
+  "basketball": {
+    "ipa": "ˈbɑːskɪtbɔːl",
+    "phonemes": [
+      "b",
+      "a_long",
+      "s",
+      "k",
+      "i_short",
+      "t",
+      "b",
+      "o_long",
+      "l"
+    ],
+    "syllables": [
+      "bas",
+      "ket",
+      "ball"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "篮球",
+    "emoji": "🏀"
+  },
+  "sport": {
+    "ipa": "spɔːt",
+    "phonemes": [
+      "s",
+      "p",
+      "o_long",
+      "t"
+    ],
+    "syllables": [
+      "sport"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "运动",
+    "emoji": "🏅"
+  },
+  "club": {
+    "ipa": "klʌb",
+    "phonemes": [
+      "k",
+      "l",
+      "schwa",
+      "b"
+    ],
+    "syllables": [
+      "club"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "俱乐部",
+    "emoji": "🏠"
+  },
+  "playground": {
+    "ipa": "ˈpleɪɡraʊnd",
+    "phonemes": [
+      "p",
+      "l",
+      "ei",
+      "g",
+      "r",
+      "au",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "play",
+      "ground"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "操场",
+    "emoji": "🏃"
+  },
+  "library": {
+    "ipa": "ˈlaɪbrəri",
+    "phonemes": [
+      "l",
+      "ai",
+      "b",
+      "r",
+      "schwa_weak",
+      "i_short"
+    ],
+    "syllables": [
+      "li",
+      "bra",
+      "ry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "图书馆",
+    "emoji": "📚"
+  },
+  "toilet": {
+    "ipa": "ˈtɔɪlɪt",
+    "phonemes": [
+      "t",
+      "oi",
+      "l",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "toi",
+      "let"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "厕所",
+    "emoji": "🚻"
+  },
+  "office": {
+    "ipa": "ˈɒfɪs",
+    "phonemes": [
+      "o_short",
+      "f",
+      "i_short",
+      "s"
+    ],
+    "syllables": [
+      "of",
+      "fice"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "办公室",
+    "emoji": "🏢"
+  },
+  "museum": {
+    "ipa": "mjuːˈziːəm",
+    "phonemes": [
+      "m",
+      "j",
+      "u_long",
+      "z",
+      "i_long",
+      "schwa_weak",
+      "m"
+    ],
+    "syllables": [
+      "mu",
+      "se",
+      "um"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "博物馆",
+    "emoji": "🏛️"
+  },
+  "cinema": {
+    "ipa": "ˈsɪnəmə",
+    "phonemes": [
+      "s",
+      "i_short",
+      "n",
+      "schwa_weak",
+      "m",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ci",
+      "ne",
+      "ma"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "电影院",
+    "emoji": "🎬"
+  },
+  "hospital": {
+    "ipa": "ˈhɒspɪtl",
+    "phonemes": [
+      "h",
+      "o_short",
+      "s",
+      "p",
+      "i_short",
+      "t",
+      "l"
+    ],
+    "syllables": [
+      "hos",
+      "pi",
+      "tal"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "医院",
+    "emoji": "🏥"
+  },
+  "restaurant": {
+    "ipa": "ˈrestrɒnt",
+    "phonemes": [
+      "r",
+      "e",
+      "s",
+      "t",
+      "r",
+      "o_short",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "res",
+      "tau",
+      "rant"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "餐厅",
+    "emoji": "🍽️"
+  },
+  "police station": {
+    "ipa": "pəˈliːs ˈsteɪʃən",
+    "phonemes": [
+      "p",
+      "schwa_weak",
+      "l",
+      "i_long",
+      "s",
+      "s",
+      "t",
+      "ei",
+      "sh",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "po",
+      "lice",
+      "sta",
+      "tion"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "警察局",
+    "emoji": "🚔"
+  },
+  "post office": {
+    "ipa": "pəʊst ˈɒfɪs",
+    "phonemes": [
+      "p",
+      "ou",
+      "s",
+      "t",
+      "o_short",
+      "f",
+      "i_short",
+      "s"
+    ],
+    "syllables": [
+      "post",
+      "of",
+      "fice"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "邮局",
+    "emoji": "🏤"
+  },
+  "bookshop": {
+    "ipa": "ˈbʊkʃɒp",
+    "phonemes": [
+      "b",
+      "u_short",
+      "k",
+      "sh",
+      "o_short",
+      "p"
+    ],
+    "syllables": [
+      "book",
+      "shop"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "书店",
+    "emoji": "📚"
+  },
+  "Chinese": {
+    "ipa": "tʃaɪˈniːz",
+    "phonemes": [
+      "ch",
+      "ai",
+      "n",
+      "i_long",
+      "z"
+    ],
+    "syllables": [
+      "Chi",
+      "nese"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "语文",
+    "emoji": "🇨🇳"
+  },
+  "Maths": {
+    "ipa": "mæθs",
+    "phonemes": [
+      "m",
+      "ae",
+      "th_unv",
+      "s"
+    ],
+    "syllables": [
+      "Maths"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "数学",
+    "emoji": "🔢"
+  },
+  "English": {
+    "ipa": "ˈɪŋɡlɪʃ",
+    "phonemes": [
+      "i_short",
+      "ng",
+      "g",
+      "l",
+      "i_short",
+      "sh"
+    ],
+    "syllables": [
+      "Eng",
+      "lish"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "英语",
+    "emoji": "🔤"
+  },
+  "Music": {
+    "ipa": "ˈmjuːzɪk",
+    "phonemes": [
+      "m",
+      "j",
+      "u_long",
+      "z",
+      "i_short",
+      "k"
+    ],
+    "syllables": [
+      "Mu",
+      "sic"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "音乐",
+    "emoji": "🎵"
+  },
+  "PE": {
+    "ipa": "piː iː",
+    "phonemes": [
+      "p",
+      "i_long",
+      "i_long"
+    ],
+    "syllables": [
+      "P",
+      "E"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "体育",
+    "emoji": "🏃"
+  },
+  "Science": {
+    "ipa": "ˈsaɪəns",
+    "phonemes": [
+      "s",
+      "ai",
+      "schwa_weak",
+      "n",
+      "s"
+    ],
+    "syllables": [
+      "Sci",
+      "ence"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "科学",
+    "emoji": "🔬"
+  },
+  "subject": {
+    "ipa": "ˈsʌbdʒɪkt",
+    "phonemes": [
+      "s",
+      "schwa",
+      "b",
+      "j_dz",
+      "i_short",
+      "k",
+      "t"
+    ],
+    "syllables": [
+      "sub",
+      "ject"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "科目",
+    "emoji": "📖"
+  },
+  "favourite": {
+    "ipa": "ˈfeɪvərɪt",
+    "phonemes": [
+      "f",
+      "ei",
+      "v",
+      "schwa_weak",
+      "r",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "fou",
+      "rite"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "最喜欢的",
+    "emoji": "❤️"
+  },
+  "happy": {
+    "ipa": "ˈhæpi",
+    "phonemes": [
+      "h",
+      "ae",
+      "p",
+      "i_short"
+    ],
+    "syllables": [
+      "hap",
+      "py"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "开心的",
+    "emoji": "😊"
+  },
+  "tired": {
+    "ipa": "ˈtaɪəd",
+    "phonemes": [
+      "t",
+      "ai",
+      "schwa_weak",
+      "d"
+    ],
+    "syllables": [
+      "ti",
+      "red"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "累的",
+    "emoji": "😴"
+  },
+  "hungry": {
+    "ipa": "ˈhʌŋɡri",
+    "phonemes": [
+      "h",
+      "schwa",
+      "ng",
+      "g",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "hun",
+      "gry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "饿的",
+    "emoji": "🍔"
+  },
+  "thirsty": {
+    "ipa": "ˈθɜːsti",
+    "phonemes": [
+      "th_unv",
+      "er_long",
+      "s",
+      "t",
+      "i_short"
+    ],
+    "syllables": [
+      "thirs",
+      "ty"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "渴的",
+    "emoji": "💧"
+  },
+  "afraid": {
+    "ipa": "əˈfreɪd",
+    "phonemes": [
+      "schwa_weak",
+      "f",
+      "r",
+      "ei",
+      "d"
+    ],
+    "syllables": [
+      "a",
+      "fraid"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "害怕的",
+    "emoji": "😨"
+  },
+  "angry": {
+    "ipa": "ˈæŋɡri",
+    "phonemes": [
+      "ae",
+      "ng",
+      "g",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "an",
+      "gry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "生气的",
+    "emoji": "😠"
+  },
+  "full": {
+    "ipa": "fʊl",
+    "phonemes": [
+      "f",
+      "u_short",
+      "l"
+    ],
+    "syllables": [
+      "full"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "饱的",
+    "emoji": "😋"
+  },
+  "sick": {
+    "ipa": "sɪk",
+    "phonemes": [
+      "s",
+      "i_short",
+      "k"
+    ],
+    "syllables": [
+      "sick"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "生病的",
+    "emoji": "🤒"
+  },
+  "busy": {
+    "ipa": "ˈbɪzi",
+    "phonemes": [
+      "b",
+      "i_short",
+      "z",
+      "i_short"
+    ],
+    "syllables": [
+      "bu",
+      "sy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "忙的",
+    "emoji": "🐝"
+  },
+  "bored": {
+    "ipa": "bɔːd",
+    "phonemes": [
+      "b",
+      "o_long",
+      "d"
+    ],
+    "syllables": [
+      "bored"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "无聊的",
+    "emoji": "😑"
+  },
+  "weather": {
+    "ipa": "ˈweðə",
+    "phonemes": [
+      "w",
+      "e",
+      "th_v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "wea",
+      "ther"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "天气",
+    "emoji": "🌤️"
+  },
+  "sunny": {
+    "ipa": "ˈsʌni",
+    "phonemes": [
+      "s",
+      "schwa",
+      "n",
+      "i_short"
+    ],
+    "syllables": [
+      "sun",
+      "ny"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "晴朗的",
+    "emoji": "☀️"
+  },
+  "rainy": {
+    "ipa": "ˈreɪni",
+    "phonemes": [
+      "r",
+      "ei",
+      "n",
+      "i_short"
+    ],
+    "syllables": [
+      "rai",
+      "ny"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "下雨的",
+    "emoji": "🌧️"
+  },
+  "windy": {
+    "ipa": "ˈwɪndi",
+    "phonemes": [
+      "w",
+      "i_short",
+      "n",
+      "d",
+      "i_short"
+    ],
+    "syllables": [
+      "win",
+      "dy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "有风的",
+    "emoji": "💨"
+  },
+  "cloudy": {
+    "ipa": "ˈklaʊdi",
+    "phonemes": [
+      "k",
+      "l",
+      "au",
+      "d",
+      "i_short"
+    ],
+    "syllables": [
+      "clou",
+      "dy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "多云的",
+    "emoji": "☁️"
+  },
+  "cold": {
+    "ipa": "kəʊld",
+    "phonemes": [
+      "k",
+      "ou",
+      "l",
+      "d"
+    ],
+    "syllables": [
+      "cold"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "冷的",
+    "emoji": "🥶"
+  },
+  "warm": {
+    "ipa": "wɔːm",
+    "phonemes": [
+      "w",
+      "o_long",
+      "m"
+    ],
+    "syllables": [
+      "warm"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "温暖的",
+    "emoji": "🌡️"
+  },
+  "cool": {
+    "ipa": "kuːl",
+    "phonemes": [
+      "k",
+      "u_long",
+      "l"
+    ],
+    "syllables": [
+      "cool"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "凉爽的",
+    "emoji": "🍃"
+  },
+  "foggy": {
+    "ipa": "ˈfɒɡi",
+    "phonemes": [
+      "f",
+      "o_short",
+      "g",
+      "i_short"
+    ],
+    "syllables": [
+      "fog",
+      "gy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "有雾的",
+    "emoji": "🌫️"
+  },
+  "snowy": {
+    "ipa": "ˈsnəʊi",
+    "phonemes": [
+      "s",
+      "n",
+      "ou",
+      "i_short"
+    ],
+    "syllables": [
+      "sno",
+      "wy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "下雪的",
+    "emoji": "❄️"
+  },
+  "plant": {
+    "ipa": "plɑːnt",
+    "phonemes": [
+      "p",
+      "l",
+      "a_long",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "plant"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "植物",
+    "emoji": "🌱"
+  },
+  "seed": {
+    "ipa": "siːd",
+    "phonemes": [
+      "s",
+      "i_long",
+      "d"
+    ],
+    "syllables": [
+      "seed"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "种子",
+    "emoji": "🌰"
+  },
+  "root": {
+    "ipa": "ruːt",
+    "phonemes": [
+      "r",
+      "u_long",
+      "t"
+    ],
+    "syllables": [
+      "root"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "根",
+    "emoji": "🌿"
+  },
+  "shadow": {
+    "ipa": "ˈʃædəʊ",
+    "phonemes": [
+      "sh",
+      "ae",
+      "d",
+      "ou"
+    ],
+    "syllables": [
+      "sha",
+      "dow"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "影子",
+    "emoji": "👤"
+  },
+  "o'clock": {
+    "ipa": "əˈklɒk",
+    "phonemes": [
+      "schwa_weak",
+      "k",
+      "l",
+      "o_short",
+      "k"
+    ],
+    "syllables": [
+      "o",
+      "clock"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "…点钟",
+    "emoji": "🕐"
+  },
+  "half": {
+    "ipa": "hɑːf",
+    "phonemes": [
+      "h",
+      "a_long",
+      "f"
+    ],
+    "syllables": [
+      "half"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "半",
+    "emoji": "⏰"
+  },
+  "past": {
+    "ipa": "pɑːst",
+    "phonemes": [
+      "p",
+      "a_long",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "past"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "过(时间)",
+    "emoji": "⏰"
+  },
+  "quarter": {
+    "ipa": "ˈkwɔːtə",
+    "phonemes": [
+      "k",
+      "w",
+      "o_long",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "quar",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "一刻钟",
+    "emoji": "⏰"
+  },
+  "Monday": {
+    "ipa": "ˈmʌndeɪ",
+    "phonemes": [
+      "m",
+      "schwa",
+      "n",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Mon",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期一",
+    "emoji": "📅"
+  },
+  "Tuesday": {
+    "ipa": "ˈtjuːzdeɪ",
+    "phonemes": [
+      "t",
+      "j",
+      "u_long",
+      "z",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Tues",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期二",
+    "emoji": "📅"
+  },
+  "Wednesday": {
+    "ipa": "ˈwenzdeɪ",
+    "phonemes": [
+      "w",
+      "e",
+      "n",
+      "z",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Wednes",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期三",
+    "emoji": "📅"
+  },
+  "Thursday": {
+    "ipa": "ˈθɜːzdeɪ",
+    "phonemes": [
+      "th_unv",
+      "er_long",
+      "z",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Thurs",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期四",
+    "emoji": "📅"
+  },
+  "Friday": {
+    "ipa": "ˈfraɪdeɪ",
+    "phonemes": [
+      "f",
+      "r",
+      "ai",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Fri",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期五",
+    "emoji": "📅"
+  },
+  "Saturday": {
+    "ipa": "ˈsætədeɪ",
+    "phonemes": [
+      "s",
+      "ae",
+      "t",
+      "schwa_weak",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Sa",
+      "tur",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期六",
+    "emoji": "📅"
+  },
+  "Sunday": {
+    "ipa": "ˈsʌndeɪ",
+    "phonemes": [
+      "s",
+      "schwa",
+      "n",
+      "d",
+      "ei"
+    ],
+    "syllables": [
+      "Sun",
+      "day"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "星期日",
+    "emoji": "📅"
+  },
+  "always": {
+    "ipa": "ˈɔːlweɪz",
+    "phonemes": [
+      "o_long",
+      "l",
+      "w",
+      "ei",
+      "z"
+    ],
+    "syllables": [
+      "al",
+      "ways"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "总是",
+    "emoji": "♾️"
+  },
+  "sometimes": {
+    "ipa": "ˈsʌmtaɪmz",
+    "phonemes": [
+      "s",
+      "schwa",
+      "m",
+      "t",
+      "ai",
+      "m",
+      "z"
+    ],
+    "syllables": [
+      "some",
+      "times"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "有时",
+    "emoji": "🔀"
+  },
+  "often": {
+    "ipa": "ˈɒfn",
+    "phonemes": [
+      "o_short",
+      "f",
+      "n"
+    ],
+    "syllables": [
+      "of",
+      "ten"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "经常",
+    "emoji": "🔄"
+  },
+  "never": {
+    "ipa": "ˈnevə",
+    "phonemes": [
+      "n",
+      "e",
+      "v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "ne",
+      "ver"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "从不",
+    "emoji": "🚫"
+  },
+  "early": {
+    "ipa": "ˈɜːli",
+    "phonemes": [
+      "er_long",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "ear",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "早地",
+    "emoji": "🌅"
+  },
+  "afternoon": {
+    "ipa": "ˌɑːftəˈnuːn",
+    "phonemes": [
+      "a_long",
+      "f",
+      "t",
+      "schwa_weak",
+      "n",
+      "u_long",
+      "n"
+    ],
+    "syllables": [
+      "af",
+      "ter",
+      "noon"
+    ],
+    "stress": [
+      2
+    ],
+    "cn": "下午",
+    "emoji": "🌇"
+  },
+  "evening": {
+    "ipa": "ˈiːvnɪŋ",
+    "phonemes": [
+      "i_long",
+      "v",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "eve",
+      "ning"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "傍晚",
+    "emoji": "🌆"
+  },
+  "doctor": {
+    "ipa": "ˈdɒktə",
+    "phonemes": [
+      "d",
+      "o_short",
+      "k",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "doc",
+      "tor"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "医生",
+    "emoji": "👨‍⚕️"
+  },
+  "fireman": {
+    "ipa": "ˈfaɪəmən",
+    "phonemes": [
+      "f",
+      "ai",
+      "schwa_weak",
+      "m",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "fire",
+      "man"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "消防员",
+    "emoji": "👨‍🚒"
+  },
+  "policeman": {
+    "ipa": "pəˈliːsmən",
+    "phonemes": [
+      "p",
+      "schwa_weak",
+      "l",
+      "i_long",
+      "s",
+      "m",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "po",
+      "lice",
+      "man"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "警察",
+    "emoji": "👮"
+  },
+  "driver": {
+    "ipa": "ˈdraɪvə",
+    "phonemes": [
+      "dr",
+      "ai",
+      "v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "dri",
+      "ver"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "司机",
+    "emoji": "🚗"
+  },
+  "farmer": {
+    "ipa": "ˈfɑːmə",
+    "phonemes": [
+      "f",
+      "a_long",
+      "m",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "far",
+      "mer"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "农民",
+    "emoji": "👨‍🌾"
+  },
+  "hobby": {
+    "ipa": "ˈhɒbi",
+    "phonemes": [
+      "h",
+      "o_short",
+      "b",
+      "i_short"
+    ],
+    "syllables": [
+      "hob",
+      "by"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "爱好",
+    "emoji": "🎯"
+  },
+  "reading": {
+    "ipa": "ˈriːdɪŋ",
+    "phonemes": [
+      "r",
+      "i_long",
+      "d",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "rea",
+      "ding"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "阅读",
+    "emoji": "📖"
+  },
+  "painting": {
+    "ipa": "ˈpeɪntɪŋ",
+    "phonemes": [
+      "p",
+      "ei",
+      "n",
+      "t",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "pain",
+      "ting"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "画画",
+    "emoji": "🎨"
+  },
+  "film": {
+    "ipa": "fɪlm",
+    "phonemes": [
+      "f",
+      "i_short",
+      "l",
+      "m"
+    ],
+    "syllables": [
+      "film"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "电影",
+    "emoji": "🎬"
+  },
+  "game": {
+    "ipa": "ɡeɪm",
+    "phonemes": [
+      "g",
+      "ei",
+      "m"
+    ],
+    "syllables": [
+      "game"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "游戏",
+    "emoji": "🎮"
+  },
+  "computer": {
+    "ipa": "kəmˈpjuːtə",
+    "phonemes": [
+      "k",
+      "schwa_weak",
+      "m",
+      "p",
+      "j",
+      "u_long",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "com",
+      "pu",
+      "ter"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "电脑",
+    "emoji": "💻"
+  },
+  "Christmas": {
+    "ipa": "ˈkrɪsməs",
+    "phonemes": [
+      "k",
+      "r",
+      "i_short",
+      "s",
+      "m",
+      "schwa_weak",
+      "s"
+    ],
+    "syllables": [
+      "Christ",
+      "mas"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "圣诞节",
+    "emoji": "🎄"
+  },
+  "festival": {
+    "ipa": "ˈfestɪvl",
+    "phonemes": [
+      "f",
+      "e",
+      "s",
+      "t",
+      "i_short",
+      "v",
+      "l"
+    ],
+    "syllables": [
+      "fes",
+      "ti",
+      "val"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "节日",
+    "emoji": "🎊"
+  },
+  "present": {
+    "ipa": "ˈpreznt",
+    "phonemes": [
+      "p",
+      "r",
+      "e",
+      "z",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "pre",
+      "sent"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "礼物",
+    "emoji": "🎁"
+  },
+  "card": {
+    "ipa": "kɑːd",
+    "phonemes": [
+      "k",
+      "a_long",
+      "d"
+    ],
+    "syllables": [
+      "card"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "贺卡",
+    "emoji": "💌"
+  },
+  "umbrella": {
+    "ipa": "ʌmˈbrelə",
+    "phonemes": [
+      "schwa",
+      "m",
+      "b",
+      "r",
+      "e",
+      "l",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "um",
+      "brel",
+      "la"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "雨伞",
+    "emoji": "☂️"
+  },
+  "sunglasses": {
+    "ipa": "ˈsʌnɡlɑːsɪz",
+    "phonemes": [
+      "s",
+      "schwa",
+      "n",
+      "g",
+      "l",
+      "a_long",
+      "s",
+      "i_short",
+      "z"
+    ],
+    "syllables": [
+      "sun",
+      "glas",
+      "ses"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "太阳镜",
+    "emoji": "🕶️"
+  },
+  "boot": {
+    "ipa": "buːt",
+    "phonemes": [
+      "b",
+      "u_long",
+      "t"
+    ],
+    "syllables": [
+      "boot"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "靴子",
+    "emoji": "🥾"
+  },
+  "pocket": {
+    "ipa": "ˈpɒkɪt",
+    "phonemes": [
+      "p",
+      "o_short",
+      "k",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "poc",
+      "ket"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "口袋",
+    "emoji": "👖"
+  },
+  "button": {
+    "ipa": "ˈbʌtn",
+    "phonemes": [
+      "b",
+      "schwa",
+      "t",
+      "n"
+    ],
+    "syllables": [
+      "but",
+      "ton"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "纽扣",
+    "emoji": "🔘"
+  },
+  "because": {
+    "ipa": "bɪˈkɒz",
+    "phonemes": [
+      "b",
+      "i_short",
+      "k",
+      "o_short",
+      "z"
+    ],
+    "syllables": [
+      "be",
+      "cause"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "因为",
+    "emoji": "💡"
+  },
+  "before": {
+    "ipa": "bɪˈfɔː",
+    "phonemes": [
+      "b",
+      "i_short",
+      "f",
+      "o_long"
+    ],
+    "syllables": [
+      "be",
+      "fore"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "在…之前",
+    "emoji": "⬅️"
+  },
+  "after": {
+    "ipa": "ˈɑːftə",
+    "phonemes": [
+      "a_long",
+      "f",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "af",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "在…之后",
+    "emoji": "➡️"
+  },
+  "between": {
+    "ipa": "bɪˈtwiːn",
+    "phonemes": [
+      "b",
+      "i_short",
+      "t",
+      "w",
+      "i_long",
+      "n"
+    ],
+    "syllables": [
+      "be",
+      "tween"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "在…之间",
+    "emoji": "↔️"
+  },
+  "behind": {
+    "ipa": "bɪˈhaɪnd",
+    "phonemes": [
+      "b",
+      "i_short",
+      "h",
+      "ai",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "be",
+      "hind"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "在…后面",
+    "emoji": "🔙"
+  },
+  "next": {
+    "ipa": "nekst",
+    "phonemes": [
+      "n",
+      "e",
+      "k",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "next"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "下一个",
+    "emoji": "⏭️"
+  },
+  "then": {
+    "ipa": "ðen",
+    "phonemes": [
+      "th_v",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "then"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "然后",
+    "emoji": "👉"
+  },
+  "also": {
+    "ipa": "ˈɔːlsəʊ",
+    "phonemes": [
+      "o_long",
+      "l",
+      "s",
+      "ou"
+    ],
+    "syllables": [
+      "al",
+      "so"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "也",
+    "emoji": "➕"
+  },
+  "together": {
+    "ipa": "təˈɡeðə",
+    "phonemes": [
+      "t",
+      "schwa_weak",
+      "g",
+      "e",
+      "th_v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "to",
+      "ge",
+      "ther"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "一起",
+    "emoji": "🤝"
+  },
+  "again": {
+    "ipa": "əˈɡen",
+    "phonemes": [
+      "schwa_weak",
+      "g",
+      "e",
+      "n"
+    ],
+    "syllables": [
+      "a",
+      "gain"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "再",
+    "emoji": "🔁"
+  },
+  "everyone": {
+    "ipa": "ˈevriwʌn",
+    "phonemes": [
+      "e",
+      "v",
+      "r",
+      "i_short",
+      "w",
+      "schwa",
+      "n"
+    ],
+    "syllables": [
+      "eve",
+      "ry",
+      "one"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "每个人",
+    "emoji": "👥"
+  },
+  "something": {
+    "ipa": "ˈsʌmθɪŋ",
+    "phonemes": [
+      "s",
+      "schwa",
+      "m",
+      "th_unv",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "some",
+      "thing"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "某物",
+    "emoji": "❓"
+  },
+  "nothing": {
+    "ipa": "ˈnʌθɪŋ",
+    "phonemes": [
+      "n",
+      "schwa",
+      "th_unv",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "no",
+      "thing"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "没有东西",
+    "emoji": "🚫"
+  },
+  "everything": {
+    "ipa": "ˈevriθɪŋ",
+    "phonemes": [
+      "e",
+      "v",
+      "r",
+      "i_short",
+      "th_unv",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "eve",
+      "ry",
+      "thing"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "一切",
+    "emoji": "✨"
+  },
+  "friend": {
+    "ipa": "frend",
+    "phonemes": [
+      "f",
+      "r",
+      "e",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "friend"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "朋友",
+    "emoji": "👫"
+  },
+  "classmate": {
+    "ipa": "ˈklɑːsmeɪt",
+    "phonemes": [
+      "k",
+      "l",
+      "a_long",
+      "s",
+      "m",
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "class",
+      "mate"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "同学",
+    "emoji": "🧑‍🎓"
+  },
+  "kind": {
+    "ipa": "kaɪnd",
+    "phonemes": [
+      "k",
+      "ai",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "kind"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "友善的",
+    "emoji": "🤗"
+  },
+  "both": {
+    "ipa": "bəʊθ",
+    "phonemes": [
+      "b",
+      "ou",
+      "th_unv"
+    ],
+    "syllables": [
+      "both"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "两者都",
+    "emoji": "✌️"
+  },
+  "story": {
+    "ipa": "ˈstɔːri",
+    "phonemes": [
+      "s",
+      "t",
+      "o_long",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "sto",
+      "ry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "故事",
+    "emoji": "📖"
+  },
+  "phrase": {
+    "ipa": "freɪz",
+    "phonemes": [
+      "f",
+      "r",
+      "ei",
+      "z"
+    ],
+    "syllables": [
+      "phrase"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "短语",
+    "emoji": "📝"
+  },
+  "sentence": {
+    "ipa": "ˈsentəns",
+    "phonemes": [
+      "s",
+      "e",
+      "n",
+      "t",
+      "schwa_weak",
+      "n",
+      "s"
+    ],
+    "syllables": [
+      "sen",
+      "tence"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "句子",
+    "emoji": "📝"
+  },
+  "word": {
+    "ipa": "wɜːd",
+    "phonemes": [
+      "w",
+      "er_long",
+      "d"
+    ],
+    "syllables": [
+      "word"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "单词",
+    "emoji": "🔤"
+  },
+  "paragraph": {
+    "ipa": "ˈpærəɡrɑːf",
+    "phonemes": [
+      "p",
+      "ae",
+      "r",
+      "schwa_weak",
+      "g",
+      "r",
+      "a_long",
+      "f"
+    ],
+    "syllables": [
+      "pa",
+      "ra",
+      "graph"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "段落",
+    "emoji": "📄"
+  },
+  "dialogue": {
+    "ipa": "ˈdaɪəlɒɡ",
+    "phonemes": [
+      "d",
+      "ai",
+      "schwa_weak",
+      "l",
+      "o_short",
+      "g"
+    ],
+    "syllables": [
+      "di",
+      "a",
+      "logue"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "对话",
+    "emoji": "💬"
+  },
+  "passage": {
+    "ipa": "ˈpæsɪdʒ",
+    "phonemes": [
+      "p",
+      "ae",
+      "s",
+      "i_short",
+      "j_dz"
+    ],
+    "syllables": [
+      "pas",
+      "sage"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "篇章",
+    "emoji": "📄"
+  },
+  "exercise": {
+    "ipa": "ˈeksəsaɪz",
+    "phonemes": [
+      "e",
+      "k",
+      "s",
+      "schwa_weak",
+      "s",
+      "ai",
+      "z"
+    ],
+    "syllables": [
+      "ex",
+      "er",
+      "cise"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "练习",
+    "emoji": "📝"
+  },
+  "example": {
+    "ipa": "ɪɡˈzɑːmpl",
+    "phonemes": [
+      "i_short",
+      "g",
+      "z",
+      "a_long",
+      "m",
+      "p",
+      "l"
+    ],
+    "syllables": [
+      "ex",
+      "am",
+      "ple"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "例子",
+    "emoji": "📌"
+  },
+  "practice": {
+    "ipa": "ˈpræktɪs",
+    "phonemes": [
+      "p",
+      "r",
+      "ae",
+      "k",
+      "t",
+      "i_short",
+      "s"
+    ],
+    "syllables": [
+      "prac",
+      "tice"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "练习",
+    "emoji": "✏️"
+  },
+  "review": {
+    "ipa": "rɪˈvjuː",
+    "phonemes": [
+      "r",
+      "i_short",
+      "v",
+      "j",
+      "u_long"
+    ],
+    "syllables": [
+      "re",
+      "view"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "复习",
+    "emoji": "🔁"
+  },
+  "unit": {
+    "ipa": "ˈjuːnɪt",
+    "phonemes": [
+      "j",
+      "u_long",
+      "n",
+      "i_short",
+      "t"
+    ],
+    "syllables": [
+      "u",
+      "nit"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "单元",
+    "emoji": "📚"
+  },
+  "text": {
+    "ipa": "tekst",
+    "phonemes": [
+      "t",
+      "e",
+      "k",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "text"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "课文",
+    "emoji": "📖"
+  },
+  "grammar": {
+    "ipa": "ˈɡræmə",
+    "phonemes": [
+      "g",
+      "r",
+      "ae",
+      "m",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "gram",
+      "mar"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "语法",
+    "emoji": "📐"
+  },
+  "vocabulary": {
+    "ipa": "vəˈkæbjələri",
+    "phonemes": [
+      "v",
+      "schwa_weak",
+      "k",
+      "ae",
+      "b",
+      "j",
+      "schwa_weak",
+      "l",
+      "schwa_weak",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "vo",
+      "ca",
+      "bu",
+      "la",
+      "ry"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "词汇",
+    "emoji": "📚"
+  },
+  "pronunciation": {
+    "ipa": "prəˌnʌnsiˈeɪʃən",
+    "phonemes": [
+      "p",
+      "r",
+      "schwa_weak",
+      "n",
+      "schwa",
+      "s",
+      "i_short",
+      "ei",
+      "sh",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "pro",
+      "nun",
+      "ci",
+      "a",
+      "tion"
+    ],
+    "stress": [
+      3
+    ],
+    "cn": "发音",
+    "emoji": "🗣️"
+  },
+  "spelling": {
+    "ipa": "ˈspelɪŋ",
+    "phonemes": [
+      "s",
+      "p",
+      "e",
+      "l",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "spel",
+      "ling"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "拼写",
+    "emoji": "🔤"
+  },
+  "meaning": {
+    "ipa": "ˈmiːnɪŋ",
+    "phonemes": [
+      "m",
+      "i_long",
+      "n",
+      "i_short",
+      "ng"
+    ],
+    "syllables": [
+      "mea",
+      "ning"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "意思",
+    "emoji": "💡"
+  },
+  "translate": {
+    "ipa": "trænzˈleɪt",
+    "phonemes": [
+      "tr",
+      "ae",
+      "n",
+      "z",
+      "l",
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "trans",
+      "late"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "翻译",
+    "emoji": "🌐"
+  },
+  "dictation": {
+    "ipa": "dɪkˈteɪʃən",
+    "phonemes": [
+      "d",
+      "i_short",
+      "k",
+      "t",
+      "ei",
+      "sh",
+      "schwa_weak",
+      "n"
+    ],
+    "syllables": [
+      "dic",
+      "ta",
+      "tion"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "听写",
+    "emoji": "✍️"
+  },
+  "quiz": {
+    "ipa": "kwɪz",
+    "phonemes": [
+      "k",
+      "w",
+      "i_short",
+      "z"
+    ],
+    "syllables": [
+      "quiz"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "测验",
+    "emoji": "📋"
+  },
+  "test": {
+    "ipa": "test",
+    "phonemes": [
+      "t",
+      "e",
+      "s",
+      "t"
+    ],
+    "syllables": [
+      "test"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "测试",
+    "emoji": "📋"
+  },
+  "score": {
+    "ipa": "skɔː",
+    "phonemes": [
+      "s",
+      "k",
+      "o_long"
+    ],
+    "syllables": [
+      "score"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "分数",
+    "emoji": "💯"
+  },
+  "mistake": {
+    "ipa": "mɪˈsteɪk",
+    "phonemes": [
+      "m",
+      "i_short",
+      "s",
+      "t",
+      "ei",
+      "k"
+    ],
+    "syllables": [
+      "mis",
+      "take"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "错误",
+    "emoji": "❌"
+  },
+  "correct": {
+    "ipa": "kəˈrekt",
+    "phonemes": [
+      "k",
+      "schwa_weak",
+      "r",
+      "e",
+      "k",
+      "t"
+    ],
+    "syllables": [
+      "cor",
+      "rect"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "正确的",
+    "emoji": "✅"
+  },
+  "complete": {
+    "ipa": "kəmˈpliːt",
+    "phonemes": [
+      "k",
+      "schwa_weak",
+      "m",
+      "p",
+      "l",
+      "i_long",
+      "t"
+    ],
+    "syllables": [
+      "com",
+      "plete"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "完成",
+    "emoji": "✅"
+  },
+  "match": {
+    "ipa": "mætʃ",
+    "phonemes": [
+      "m",
+      "ae",
+      "ch"
+    ],
+    "syllables": [
+      "match"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "配对",
+    "emoji": "🔗"
+  },
+  "choose": {
+    "ipa": "tʃuːz",
+    "phonemes": [
+      "ch",
+      "u_long",
+      "z"
+    ],
+    "syllables": [
+      "choose"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "选择",
+    "emoji": "👆"
+  },
+  "fill": {
+    "ipa": "fɪl",
+    "phonemes": [
+      "f",
+      "i_short",
+      "l"
+    ],
+    "syllables": [
+      "fill"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "填写",
+    "emoji": "✏️"
+  },
+  "blank": {
+    "ipa": "blæŋk",
+    "phonemes": [
+      "b",
+      "l",
+      "ae",
+      "ng",
+      "k"
+    ],
+    "syllables": [
+      "blank"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "空白",
+    "emoji": "⬜"
+  },
+  "number": {
+    "ipa": "ˈnʌmbə",
+    "phonemes": [
+      "n",
+      "schwa",
+      "m",
+      "b",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "num",
+      "ber"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "数字",
+    "emoji": "🔢"
+  },
+  "letter": {
+    "ipa": "ˈletə",
+    "phonemes": [
+      "l",
+      "e",
+      "t",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "let",
+      "ter"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "字母",
+    "emoji": "🔤"
+  },
+  "sound": {
+    "ipa": "saʊnd",
+    "phonemes": [
+      "s",
+      "au",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "sound"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "声音",
+    "emoji": "🔊"
+  },
+  "picture": {
+    "ipa": "ˈpɪktʃə",
+    "phonemes": [
+      "p",
+      "i_short",
+      "k",
+      "ch",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "pic",
+      "ture"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "图片",
+    "emoji": "🖼️"
+  },
+  "page": {
+    "ipa": "peɪdʒ",
+    "phonemes": [
+      "p",
+      "ei",
+      "j_dz"
+    ],
+    "syllables": [
+      "page"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "页",
+    "emoji": "📄"
+  },
+  "please": {
+    "ipa": "pliːz",
+    "phonemes": [
+      "p",
+      "l",
+      "i_long",
+      "z"
+    ],
+    "syllables": [
+      "please"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "请",
+    "emoji": "🙏"
+  },
+  "quiet": {
+    "ipa": "ˈkwaɪət",
+    "phonemes": [
+      "k",
+      "w",
+      "ai",
+      "schwa_weak",
+      "t"
+    ],
+    "syllables": [
+      "qui",
+      "et"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "安静",
+    "emoji": "🤫"
+  },
+  "repeat": {
+    "ipa": "rɪˈpiːt",
+    "phonemes": [
+      "r",
+      "i_short",
+      "p",
+      "i_long",
+      "t"
+    ],
+    "syllables": [
+      "re",
+      "peat"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "重复",
+    "emoji": "🔁"
+  },
+  "ready": {
+    "ipa": "ˈredi",
+    "phonemes": [
+      "r",
+      "e",
+      "d",
+      "i_short"
+    ],
+    "syllables": [
+      "rea",
+      "dy"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "准备好",
+    "emoji": "✋"
+  },
+  "begin": {
+    "ipa": "bɪˈɡɪn",
+    "phonemes": [
+      "b",
+      "i_short",
+      "g",
+      "i_short",
+      "n"
+    ],
+    "syllables": [
+      "be",
+      "gin"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "开始",
+    "emoji": "▶️"
+  },
+  "stop": {
+    "ipa": "stɒp",
+    "phonemes": [
+      "s",
+      "t",
+      "o_short",
+      "p"
+    ],
+    "syllables": [
+      "stop"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "停",
+    "emoji": "⏹️"
+  },
+  "stand": {
+    "ipa": "stænd",
+    "phonemes": [
+      "s",
+      "t",
+      "ae",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "stand"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "站",
+    "emoji": "🧍"
+  },
+  "follow": {
+    "ipa": "ˈfɒləʊ",
+    "phonemes": [
+      "f",
+      "o_short",
+      "l",
+      "ou"
+    ],
+    "syllables": [
+      "fol",
+      "low"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "跟读",
+    "emoji": "👣"
+  },
+  "loud": {
+    "ipa": "laʊd",
+    "phonemes": [
+      "l",
+      "au",
+      "d"
+    ],
+    "syllables": [
+      "loud"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "大声的",
+    "emoji": "📢"
+  },
+  "slowly": {
+    "ipa": "ˈsləʊli",
+    "phonemes": [
+      "s",
+      "l",
+      "ou",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "slow",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "慢慢地",
+    "emoji": "🐢"
+  },
+  "quickly": {
+    "ipa": "ˈkwɪkli",
+    "phonemes": [
+      "k",
+      "w",
+      "i_short",
+      "k",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "quick",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "快速地",
+    "emoji": "⚡"
+  },
+  "carefully": {
+    "ipa": "ˈkeəfəli",
+    "phonemes": [
+      "k",
+      "ea",
+      "f",
+      "schwa_weak",
+      "l",
+      "i_short"
+    ],
+    "syllables": [
+      "care",
+      "ful",
+      "ly"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "仔细地",
+    "emoji": "🧐"
+  },
+  "excellent": {
+    "ipa": "ˈeksələnt",
+    "phonemes": [
+      "e",
+      "k",
+      "s",
+      "schwa_weak",
+      "l",
+      "schwa_weak",
+      "n",
+      "t"
+    ],
+    "syllables": [
+      "ex",
+      "cel",
+      "lent"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "太棒了",
+    "emoji": "🌟"
+  },
+  "wonderful": {
+    "ipa": "ˈwʌndəfəl",
+    "phonemes": [
+      "w",
+      "schwa",
+      "n",
+      "d",
+      "schwa_weak",
+      "f",
+      "schwa_weak",
+      "l"
+    ],
+    "syllables": [
+      "won",
+      "der",
+      "ful"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "精彩",
+    "emoji": "✨"
+  },
+  "perfect": {
+    "ipa": "ˈpɜːfɪkt",
+    "phonemes": [
+      "p",
+      "er_long",
+      "f",
+      "i_short",
+      "k",
+      "t"
+    ],
+    "syllables": [
+      "per",
+      "fect"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "完美的",
+    "emoji": "💯"
+  },
+  "great": {
+    "ipa": "ɡreɪt",
+    "phonemes": [
+      "g",
+      "r",
+      "ei",
+      "t"
+    ],
+    "syllables": [
+      "great"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "太好了",
+    "emoji": "👏"
+  },
+  "clever": {
+    "ipa": "ˈklevə",
+    "phonemes": [
+      "k",
+      "l",
+      "e",
+      "v",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "cle",
+      "ver"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "聪明的",
+    "emoji": "🧠"
+  },
+  "brave": {
+    "ipa": "breɪv",
+    "phonemes": [
+      "b",
+      "r",
+      "ei",
+      "v"
+    ],
+    "syllables": [
+      "brave"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "勇敢的",
+    "emoji": "💪"
+  },
+  "sorry": {
+    "ipa": "ˈsɒri",
+    "phonemes": [
+      "s",
+      "o_short",
+      "r",
+      "i_short"
+    ],
+    "syllables": [
+      "sor",
+      "ry"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "对不起",
+    "emoji": "😔"
+  },
+  "welcome": {
+    "ipa": "ˈwelkəm",
+    "phonemes": [
+      "w",
+      "e",
+      "l",
+      "k",
+      "schwa_weak",
+      "m"
+    ],
+    "syllables": [
+      "wel",
+      "come"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "欢迎",
+    "emoji": "👋"
+  },
+  "remember": {
+    "ipa": "rɪˈmembə",
+    "phonemes": [
+      "r",
+      "i_short",
+      "m",
+      "e",
+      "m",
+      "b",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "re",
+      "mem",
+      "ber"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "记住",
+    "emoji": "🧠"
+  },
+  "forget": {
+    "ipa": "fəˈɡet",
+    "phonemes": [
+      "f",
+      "schwa_weak",
+      "g",
+      "e",
+      "t"
+    ],
+    "syllables": [
+      "for",
+      "get"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "忘记",
+    "emoji": "🤔"
+  },
+  "understand": {
+    "ipa": "ˌʌndəˈstænd",
+    "phonemes": [
+      "schwa",
+      "n",
+      "d",
+      "schwa_weak",
+      "s",
+      "t",
+      "ae",
+      "n",
+      "d"
+    ],
+    "syllables": [
+      "un",
+      "der",
+      "stand"
+    ],
+    "stress": [
+      2
+    ],
+    "cn": "理解",
+    "emoji": "💡"
+  },
+  "guess": {
+    "ipa": "ɡes",
+    "phonemes": [
+      "g",
+      "e",
+      "s"
+    ],
+    "syllables": [
+      "guess"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "猜",
+    "emoji": "🤔"
+  },
+  "tell": {
+    "ipa": "tel",
+    "phonemes": [
+      "t",
+      "e",
+      "l"
+    ],
+    "syllables": [
+      "tell"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "告诉",
+    "emoji": "🗣️"
+  },
+  "show": {
+    "ipa": "ʃəʊ",
+    "phonemes": [
+      "sh",
+      "ou"
+    ],
+    "syllables": [
+      "show"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "展示",
+    "emoji": "👀"
+  },
+  "use": {
+    "ipa": "juːz",
+    "phonemes": [
+      "j",
+      "u_long",
+      "z"
+    ],
+    "syllables": [
+      "use"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "使用",
+    "emoji": "🔧"
+  },
+  "copy": {
+    "ipa": "ˈkɒpi",
+    "phonemes": [
+      "k",
+      "o_short",
+      "p",
+      "i_short"
+    ],
+    "syllables": [
+      "co",
+      "py"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "抄写",
+    "emoji": "📋"
+  },
+  "check": {
+    "ipa": "tʃek",
+    "phonemes": [
+      "ch",
+      "e",
+      "k"
+    ],
+    "syllables": [
+      "check"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "检查",
+    "emoji": "✅"
+  },
+  "discuss": {
+    "ipa": "dɪˈskʌs",
+    "phonemes": [
+      "d",
+      "i_short",
+      "s",
+      "k",
+      "schwa",
+      "s"
+    ],
+    "syllables": [
+      "dis",
+      "cuss"
+    ],
+    "stress": [
+      1
+    ],
+    "cn": "讨论",
+    "emoji": "💬"
+  },
+  "share": {
+    "ipa": "ʃeə",
+    "phonemes": [
+      "sh",
+      "ea"
+    ],
+    "syllables": [
+      "share"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "分享",
+    "emoji": "🤝"
+  },
+  "time": {
+    "ipa": "taɪm",
+    "phonemes": [
+      "t",
+      "ai",
+      "m"
+    ],
+    "syllables": [
+      "time"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "时间",
+    "emoji": "⏰"
+  },
+  "group": {
+    "ipa": "ɡruːp",
+    "phonemes": [
+      "g",
+      "r",
+      "u_long",
+      "p"
+    ],
+    "syllables": [
+      "group"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "小组",
+    "emoji": "👥"
+  },
+  "partner": {
+    "ipa": "ˈpɑːtnə",
+    "phonemes": [
+      "p",
+      "a_long",
+      "t",
+      "n",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "part",
+      "ner"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "搭档",
+    "emoji": "🤝"
+  },
+  "team": {
+    "ipa": "tiːm",
+    "phonemes": [
+      "t",
+      "i_long",
+      "m"
+    ],
+    "syllables": [
+      "team"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "团队",
+    "emoji": "👥"
+  },
+  "winner": {
+    "ipa": "ˈwɪnə",
+    "phonemes": [
+      "w",
+      "i_short",
+      "n",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "win",
+      "ner"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "赢家",
+    "emoji": "🏆"
+  },
+  "loser": {
+    "ipa": "ˈluːzə",
+    "phonemes": [
+      "l",
+      "u_long",
+      "z",
+      "schwa_weak"
+    ],
+    "syllables": [
+      "lo",
+      "ser"
+    ],
+    "stress": [
+      0
+    ],
+    "cn": "输家",
+    "emoji": "😢"
+  }
+}
