@@ -131,16 +131,25 @@ function playBuffer(audioBuf, rate = 1) {
   });
 }
 
-/** 播放音标：优先本地文件 */
-export async function playPhoneme(phonemeId, rate = 1) {
+/** 播放音标：优先本地文件 → 例词音频 → TTS 兜底 */
+export async function playPhoneme(phonemeId, rate = 1, exampleWord = null) {
   if (playing) return false;
   playing = true;
   try {
     const localPath = `assets/audio/phonemes/${phonemeId}.mp3`;
     const sources = [
       () => fetchLocalAudio(localPath).then(buf => playBuffer(buf, rate)),
-      () => speakTTS("", { rate }) // 音标名无法被词典识别，直接用 TTS 兜底；这里不朗读，留给上层组合朗读例词
     ];
+    // 有例词时，用本地缓存的例词音频作为降级方案
+    if (exampleWord) {
+      const wordPath = `assets/audio/words/${encodeURIComponent(exampleWord)}.mp3`;
+      const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(exampleWord)}&type=2`;
+      sources.push(
+        () => fetchLocalAudio(wordPath).then(buf => playBuffer(buf, rate)),
+        () => playAudioElement(youdaoUrl, 2500),
+      );
+    }
+    sources.push(() => speakTTS(phonemeId.replace(/_/g, ' '), { rate }));
     for (const src of sources) {
       try { await src(); return true; } catch (_) { /* 继续降级 */ }
     }
