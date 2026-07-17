@@ -363,7 +363,8 @@ function renderRecordTab(content, username) {
 
     for (const item of chartMeta) {
       const ph = phonemes[item.phonemeId];
-      if (!ph) continue;
+      const isPractice = item.phonemeId === "practice";
+      if (!ph && !isPractice) continue;
       const score = getRecordingScoreForUser(username, "phoneme-chart", item.phonemeId);
       const row = el("div", {
         style: {
@@ -371,12 +372,20 @@ function renderRecordTab(content, username) {
           padding: "10px 0", borderBottom: "1px solid #eee"
         }
       });
-      row.append(el("span", {
-        style: { fontFamily: "var(--font-ipa)", fontSize: "20px", fontWeight: "bold", minWidth: "40px", color: "#5DAEDE" }
-      }, [ph.ipa]));
-      row.append(el("span", {
-        style: { fontSize: "12px", color: "#8896A6", minWidth: "60px" }
-      }, [ph.hint.slice(0, 12) + "…"]));
+
+      // 显示名称：自由练习或音标符号
+      if (isPractice) {
+        row.append(el("span", {
+          style: { fontSize: "15px", fontWeight: "bold", minWidth: "70px", color: "#5DAEDE" }
+        }, ["🎙️ 自由练习"]));
+      } else {
+        row.append(el("span", {
+          style: { fontFamily: "var(--font-ipa)", fontSize: "20px", fontWeight: "bold", minWidth: "40px", color: "#5DAEDE" }
+        }, [ph.ipa]));
+        row.append(el("span", {
+          style: { fontSize: "12px", color: "#8896A6", minWidth: "60px" }
+        }, [ph.hint.slice(0, 12) + "…"]));
+      }
 
       row.append(el("button", {
         class: "btn", style: { minWidth: "48px", minHeight: "36px", fontSize: "13px", padding: "4px 10px" },
@@ -387,7 +396,7 @@ function renderRecordTab(content, username) {
         }
       }, ["▶️ 听录音"]));
 
-      if (ph.examples && ph.examples[0]) {
+      if (ph && ph.examples && ph.examples[0]) {
         row.append(el("button", {
           class: "btn btn-ghost", style: { minWidth: "48px", minHeight: "36px", fontSize: "13px", padding: "4px 10px" },
           onclick: () => playWord(ph.examples[0], 0.8)
@@ -396,6 +405,7 @@ function renderRecordTab(content, username) {
 
       const starBox = el("div", { style: { display: "flex", gap: "2px", marginLeft: "auto" } });
       for (let star = 1; star <= 3; star++) {
+        const labelName = isPractice ? "自由练习" : `/${ph.ipa}/`;
         const btn = el("button", {
           style: {
             background: "transparent", border: "none", fontSize: "22px", cursor: "pointer",
@@ -404,7 +414,7 @@ function renderRecordTab(content, username) {
           },
           onclick: () => {
             scoreRecordingForUser(username, "phoneme-chart", item.phonemeId, star);
-            toast(`已给 ${username} 的 /${ph.ipa}/ 打 ${star} 星`);
+            toast(`已给 ${username} 的${labelName}打 ${star} 星`);
             [...starBox.children].forEach((b, i) => {
               b.style.color = (i < star) ? "#F7B801" : "#D5DBE3";
             });

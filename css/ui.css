@@ -658,6 +658,18 @@
   background: linear-gradient(135deg, #F0F9FF, #E8F4FD);
   border: 1px solid #BEE3F8;
 }
+/* 全局录音栏（固定在音标列表上方） */
+.phoneme-rec-bar {
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #F0F9FF, #E8F4FD);
+  border: 1px solid #BEE3F8;
+}
+@keyframes rec-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
 
 /* 音标浮窗按钮 */
 .phoneme-fab {

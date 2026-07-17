@@ -324,7 +324,7 @@ export function recordChapterResult(chapterId, correct, total) {
 
   s.dino.food += gained; // 每星 1 音符
   persist();
-  return { stars, gained };
+  return { stars, bestStars: s.stars[chapterId], gained };
 }
 
 /** 添加贴纸（去重） */
@@ -397,6 +397,13 @@ export function markPhonemeLearned(chapterId, phonemeId) {
 /** 获取某章节已学习的音标列表 */
 export function getLearnedPhonemes(chapterId) {
   return getState().learnedPhonemes[chapterId] || [];
+}
+
+/** 重置某章节的音标学习进度（闯关不满星时强制重学） */
+export function resetLearnedPhonemes(chapterId) {
+  const s = getState();
+  s.learnedPhonemes[chapterId] = [];
+  persist();
 }
 
 /** 判断某章节是否全部音标已学完 */

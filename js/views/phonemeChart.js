@@ -12,6 +12,7 @@ import {
 } from "../recorder.js";
 
 const CHART_CHAPTER_ID = "phoneme-chart";
+const PRACTICE_PHONEME_ID = "practice";
 
 /** 音标类型分组定义（有序） */
 const TYPE_GROUPS = [
@@ -68,6 +69,11 @@ async function renderChart(container, showHeader) {
     container.append(el("p", {
       style: { textAlign: "center", color: "#5D6D7E", margin: "0 0 16px", fontSize: "14px" }
     }, ["点击音标卡片听发音，展开详情可跟读练习和录音"]));
+  }
+
+  // 全局录音栏（固定区域，不随详情面板销毁）
+  if (enableRecording && isRecordingSupported()) {
+    container.append(buildRecordingBar());
   }
 
   // 详情弹出层（复用）
@@ -216,59 +222,53 @@ function showDetail(ph) {
     detailPanel.append(exRow);
   }
 
-  // 录音功能区（仅 enableRecording=true 时）
-  if (enableRecording && isRecordingSupported()) {
-    renderRecordingSection(detailPanel, ph);
-  }
-
   // 滚动到详情区域
   detailPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
-/** 渲染录音功能区 */
-function renderRecordingSection(panel, ph) {
-  const recBox = el("div", { class: "phoneme-rec-box" });
-  recBox.append(el("div", {
-    style: { fontWeight: "bold", fontSize: "14px", marginBottom: "8px", color: "#2C5F7C" }
-  }, ["🎙️ 跟读练习"]));
+/** 构建全局录音栏（独立于详情面板，始终可见） */
+function buildRecordingBar() {
+  const recBox = el("div", { class: "phoneme-rec-bar" });
 
   const statusDot = el("span", {
     style: {
-      display: "inline-block", width: "10px", height: "10px",
-      borderRadius: "50%", marginRight: "6px", background: "#ccc",
-      transition: "background .3s"
+      display: "inline-block", width: "12px", height: "12px",
+      borderRadius: "50%", marginRight: "8px", background: "#ccc",
+      transition: "background .3s", flexShrink: "0"
     }
   });
   const statusText = el("span", {
-    style: { fontSize: "13px", color: "#5D6D7E" }
-  }, ["准备录音"]);
+    style: { fontSize: "14px", color: "#5D6D7E", flex: "1" }
+  }, ["点击开始，自由练习跟读"]);
 
   const recBtn = el("button", {
-    class: "btn", style: { background: "#E74C3C", color: "#fff", minWidth: "110px" },
+    class: "btn", style: { background: "#E74C3C", color: "#fff", minWidth: "130px", flexShrink: "0" },
     onclick: async () => {
       if (isRec()) {
         recBtn.disabled = true;
         statusText.textContent = "保存中…";
         const blob = await stopRecording();
         if (blob) {
-          await saveRecording(CHART_CHAPTER_ID, ph.id, blob);
-          toast("✅ 录音已保存！");
-          statusText.textContent = "已保存，点击回放";
+          await saveRecording(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID, blob);
+          toast("✅ 练习录音已保存！");
+          statusText.textContent = "已保存，可以回放或继续练习";
           statusDot.style.background = "#27AE60";
+          statusDot.style.animation = "";
           playbackBtn.style.display = "";
         } else {
-          statusText.textContent = "录音失败，请重试";
+          statusText.textContent = "保存失败，请重试";
           statusDot.style.background = "#ccc";
+          statusDot.style.animation = "";
         }
         recBtn.textContent = "🎤 开始录音";
         recBtn.disabled = false;
       } else {
         const ok = await startRecording();
         if (ok) {
-          recBtn.textContent = "⏹️ 停止录音";
+          recBtn.textContent = "⏹️ 停止并保存";
           statusDot.style.background = "#E74C3C";
-          statusDot.style.animation = "pulse 1s infinite";
-          statusText.textContent = "正在录音…请发音";
+          statusDot.style.animation = "rec-pulse 1s infinite";
+          statusText.textContent = "正在录音…可以自由浏览和跟读";
         } else {
           toast("无法启动录音，请允许麦克风权限");
         }
@@ -277,38 +277,39 @@ function renderRecordingSection(panel, ph) {
   }, ["🎤 开始录音"]);
 
   const playbackBtn = el("button", {
-    class: "btn btn-ghost", style: { display: "none", color: "#2980B9" },
+    class: "btn btn-ghost", style: { display: "none", color: "#2980B9", flexShrink: "0" },
     onclick: async () => {
-      const blob = await getRecording(CHART_CHAPTER_ID, ph.id);
+      const blob = await getRecording(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID);
       if (blob) playBlob(blob);
       else toast("还没有录音哦~");
     }
   }, ["▶️ 回放"]);
 
+  // 家长评分显示
+  const scoreLabel = el("span", {
+    style: { display: "none", fontSize: "13px", color: "#8B6914", flexShrink: "0" }
+  });
+
   // 检查已有录音
-  getRecording(CHART_CHAPTER_ID, ph.id).then(blob => {
+  getRecording(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID).then(blob => {
     if (blob) {
       playbackBtn.style.display = "";
       statusDot.style.background = "#27AE60";
-      statusText.textContent = "已有录音，点击回放";
-      const score = getRecordingScore(CHART_CHAPTER_ID, ph.id);
+      statusText.textContent = "已有练习录音，可回放";
+      const score = getRecordingScore(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID);
       if (score > 0) {
-        scoreLabel.textContent = `家长评分：${"⭐".repeat(score)}${"☆".repeat(3 - score)}`;
+        scoreLabel.textContent = `${"⭐".repeat(score)}${"☆".repeat(3 - score)}`;
         scoreLabel.style.display = "";
       }
     }
   });
 
-  const scoreLabel = el("div", {
-    style: { display: "none", marginTop: "6px", fontSize: "13px", color: "#8B6914" }
-  });
-
   recBox.append(
-    el("div", { style: { display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" } }, [statusDot, statusText]),
-    el("div", { style: { display: "flex", gap: "10px", flexWrap: "wrap" } }, [recBtn, playbackBtn]),
-    scoreLabel
+    el("div", {
+      style: { display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }
+    }, [statusDot, statusText, recBtn, playbackBtn, scoreLabel])
   );
-  panel.append(recBox);
+  return recBox;
 }
 
 export function unmount() {

@@ -3,7 +3,7 @@
 import { $, el, toast, sleep } from "../util.js";
 import { getChapter, chapterList, loadAll } from "../data.js";
 import {
-  getState, recordChapterResult, unlockNext, grantSticker
+  getState, recordChapterResult, unlockNext, grantSticker, resetLearnedPhonemes
 } from "../store.js";
 import { go } from "../router.js";
 import { sfxBoss } from "../audio.js";
@@ -16,9 +16,14 @@ export async function mount(container, params) {
   if (!chapter) { container.innerHTML = `<p>章节不存在。</p>`; return; }
 
   // 记录成绩、解锁下一章、发放贴纸
-  const { stars, gained } = recordChapterResult(chapter.id, c, t);
+  const { stars, bestStars, gained } = recordChapterResult(chapter.id, c, t);
   const nextId = unlockNext(chapterList().map(x => x.id), chapter.id);
   const newSticker = (stars >= 1) ? grantSticker(chapter.reward) : false;
+
+  // 不满 3 星：重置本章音标学习进度，强制再学一遍
+  if (bestStars < 3) {
+    resetLearnedPhonemes(chapter.id);
+  }
 
   // 标题与动画
   let headline = "继续加油！";
@@ -42,7 +47,7 @@ export async function mount(container, params) {
   [0, 1, 2].forEach((i) => {
     const s = el("span", { class: "star" }, ["⭐"]);
     starsBox.append(s);
-    if (i < stars) {
+    if (i < bestStars) {
       setTimeout(() => s.classList.add("on"), 300 + i * 350);
     }
   });
@@ -67,17 +72,27 @@ export async function mount(container, params) {
   container.append(rewards);
 
   // 操作按钮
-  const actions = el("div", {
-    style: { display: "flex", gap: "12px", justifyContent: "center", marginTop: "20px", flexWrap: "wrap" }
-  }, [
-    el("button", { class: "btn btn-primary", onclick: () => go(`#/lesson/${chapter.id}`) },
-      [`🔁 再学一遍`]),
-    nextId
-      ? el("button", { class: "btn btn-accent", onclick: () => go(`#/lesson/${nextId}`) },
-          [`➡️ 下一关`])
-      : el("button", { class: "btn btn-accent", onclick: () => go("#/map") },
-          [`🗺️ 回到地图`])
-  ]);
+  const btnStyle = { display: "flex", gap: "12px", justifyContent: "center", marginTop: "20px", flexWrap: "wrap" };
+  const actions = el("div", { style: btnStyle });
+
+  // 满星时显示「再次闯关」快捷入口
+  if (bestStars >= 3) {
+    actions.append(el("button", { class: "btn btn-primary", onclick: () => go(`#/quiz/${chapter.id}`) },
+      [`🔁 再次闯关`]));
+  }
+
+  // 再学一遍（始终显示）
+  actions.append(el("button", { class: "btn btn-ghost", onclick: () => go(`#/lesson/${chapter.id}`) },
+    [`📖 再学一遍`]));
+
+  // 下一关 / 回到地图
+  if (nextId) {
+    actions.append(el("button", { class: "btn btn-accent", onclick: () => go(`#/lesson/${nextId}`) },
+      [`➡️ 下一关`]));
+  } else {
+    actions.append(el("button", { class: "btn btn-accent", onclick: () => go("#/map") },
+      [`🗺️ 回到地图`]));
+  }
   container.append(actions);
 }
 

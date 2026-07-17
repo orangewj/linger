@@ -1,7 +1,7 @@
 // lesson.js —— 教学页：按章节展示音标学习 + 发音规则 + 例词朗读 + 进入闯关
 // 闯关按钮需学完本章全部音标后才解锁
 
-import { el, $, toast } from "../util.js";
+import { el, $, toast, pickN } from "../util.js";
 import { getChapter, loadAll, getPhoneme, wordsForChapter } from "../data.js";
 import { playPhoneme, playWord, speakHint, isPlaying } from "../audio.js";
 import { go } from "../router.js";
@@ -92,12 +92,13 @@ export async function mount(container, params) {
     renderHero(container, hero, dots, phonemeIds, chapter.id, currentIdx);
   }
 
-  // 例词网格
-  const words = wordsForChapter(chapter.id);
+  // 例词网格（每次随机抽 20 个）
+  const allWords = wordsForChapter(chapter.id);
+  const words = pickN(allWords, 20);
   if (words.length > 0) {
     container.append(el("h3", {
       style: { margin: "18px 0 10px", fontSize: "18px" }
-    }, [`🎯 例词（点击卡片听发音）`]));
+    }, [`🎯 例词（随机 ${words.length} 个，共 ${allWords.length} 个）`]));
     const grid = el("div", { class: "word-grid" });
     for (const w of words) {
       const card = el("div", { class: "word-card", onclick: async () => {
