@@ -337,8 +337,91 @@ function renderRecordTab(content, username) {
     content.append(card);
   }
 
-  // 若无已解锁章节
-  if (content.children.length === 1) {
+  // 音标大全录音（phoneme-chart）
+  const chartMeta = getChapterRecordingMetaForUser(username, "phoneme-chart");
+  if (chartMeta.length > 0) {
+    const { phonemes } = getAllSync();
+    const chartScored = chartMeta.filter(m => m.score > 0).length;
+    const chartCard = el("div", {
+      style: {
+        marginBottom: "10px", borderRadius: "12px", overflow: "hidden",
+        border: "2px solid #5DAEDE44", background: "#5DAEDE0D"
+      }
+    });
+    const chartBody = el("div", { style: { display: "none", padding: "0 14px 14px" } });
+    const chartHeader = el("div", {
+      style: {
+        padding: "12px 14px", cursor: "pointer", display: "flex",
+        alignItems: "center", justifyContent: "space-between"
+      },
+      onclick: () => { chartBody.style.display = chartBody.style.display === "none" ? "block" : "none"; }
+    }, [
+      el("span", { style: { fontWeight: "bold", fontSize: "15px" } }, ["🔤 音标大全"]),
+      el("span", { style: { fontSize: "13px", color: "#5D6D7E" } },
+        [`${chartMeta.length} 条录音 · ${chartScored} 已评分`])
+    ]);
+
+    for (const item of chartMeta) {
+      const ph = phonemes[item.phonemeId];
+      if (!ph) continue;
+      const score = getRecordingScoreForUser(username, "phoneme-chart", item.phonemeId);
+      const row = el("div", {
+        style: {
+          display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap",
+          padding: "10px 0", borderBottom: "1px solid #eee"
+        }
+      });
+      row.append(el("span", {
+        style: { fontFamily: "var(--font-ipa)", fontSize: "20px", fontWeight: "bold", minWidth: "40px", color: "#5DAEDE" }
+      }, [ph.ipa]));
+      row.append(el("span", {
+        style: { fontSize: "12px", color: "#8896A6", minWidth: "60px" }
+      }, [ph.hint.slice(0, 12) + "…"]));
+
+      row.append(el("button", {
+        class: "btn", style: { minWidth: "48px", minHeight: "36px", fontSize: "13px", padding: "4px 10px" },
+        onclick: async () => {
+          const blob = await getRecordingForUser(username, "phoneme-chart", item.phonemeId);
+          if (blob) playBlob(blob);
+          else toast("找不到录音文件");
+        }
+      }, ["▶️ 听录音"]));
+
+      if (ph.examples && ph.examples[0]) {
+        row.append(el("button", {
+          class: "btn btn-ghost", style: { minWidth: "48px", minHeight: "36px", fontSize: "13px", padding: "4px 10px" },
+          onclick: () => playWord(ph.examples[0], 0.8)
+        }, ["🔊 参考"]));
+      }
+
+      const starBox = el("div", { style: { display: "flex", gap: "2px", marginLeft: "auto" } });
+      for (let star = 1; star <= 3; star++) {
+        const btn = el("button", {
+          style: {
+            background: "transparent", border: "none", fontSize: "22px", cursor: "pointer",
+            color: star <= score ? "#F7B801" : "#D5DBE3",
+            transition: "color .2s, transform .15s"
+          },
+          onclick: () => {
+            scoreRecordingForUser(username, "phoneme-chart", item.phonemeId, star);
+            toast(`已给 ${username} 的 /${ph.ipa}/ 打 ${star} 星`);
+            [...starBox.children].forEach((b, i) => {
+              b.style.color = (i < star) ? "#F7B801" : "#D5DBE3";
+            });
+          }
+        }, [star <= score ? "⭐" : "☆"]);
+        starBox.append(btn);
+      }
+      row.append(starBox);
+      chartBody.append(row);
+    }
+
+    chartCard.append(chartHeader, chartBody);
+    content.append(chartCard);
+  }
+
+  // 若无任何录音且无解锁章节
+  if (content.children.length === 1 && chartMeta.length === 0) {
     content.append(el("div", { style: { color: "#8896A6", fontSize: "14px", marginTop: "12px" } },
       [`${username} 还没有解锁任何章节，让 ta 先去地图学习吧~`]));
   }

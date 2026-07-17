@@ -10,6 +10,8 @@ import * as quizView   from "./views/quiz.js";
 import * as resultView from "./views/result.js";
 import * as stickersView from "./views/stickers.js";
 import * as dinoView   from "./views/dino.js";
+import * as phonemeChartView from "./views/phonemeChart.js";
+import { openPhonemePopup } from "./views/phonemePopup.js";
 import { openParentPanel } from "./views/parent.js";
 import { getState, tickUsage, getUserList, getCurrentUser, login, createUser, hasPassword, logout, getLastUser, ensureAdmin, adminLogin } from "./store.js";
 
@@ -20,6 +22,7 @@ router.register("/quiz/:chapterId",      quizView);
 router.register("/result/:chapterId",    resultView);
 router.register("/stickers",             stickersView);
 router.register("/dino",                 dinoView);
+router.register("/phoneme-chart",        phonemeChartView);
 
 /** 随机头像图标 */
 const AVATARS = ["🦊","🐼","🐨","🐯","🦁","🐸","🐵","🐰","🐻","🐶","🦄","🐲"];
@@ -255,6 +258,10 @@ document.addEventListener("DOMContentLoaded", () => {
   // 绑定切换用户按钮
   const switchBtn = $("#switch-user-btn");
   if (switchBtn) switchBtn.addEventListener("click", switchUser);
+
+  // 绑定音标浮窗按钮
+  const fab = $("#phoneme-fab");
+  if (fab) fab.addEventListener("click", () => openPhonemePopup());
 
   // 绑定家长入口按钮
   const parentBtn = $("#parent-entry-btn");

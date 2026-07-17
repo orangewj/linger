@@ -577,3 +577,124 @@
   outline: 2px solid var(--c-primary);
   border-color: var(--c-primary);
 }
+
+/* ==== 音标大全 ==== */
+.phoneme-section {
+  margin-bottom: 20px;
+}
+.phoneme-section-title {
+  display: flex; align-items: center;
+  margin-bottom: 10px; padding-bottom: 6px;
+  border-bottom: 1px solid var(--c-border);
+}
+.phoneme-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  gap: 10px;
+}
+@media (orientation: landscape) and (min-width: 900px) {
+  .phoneme-chart-grid { grid-template-columns: repeat(7, 1fr); }
+}
+.phoneme-card {
+  background: var(--c-surface);
+  border-radius: var(--radius-sm);
+  padding: 12px 8px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .2s ease;
+  border-left: 3px solid var(--c-primary);
+}
+.phoneme-card:active { transform: scale(.93); }
+.phoneme-card-ipa {
+  font-family: var(--font-ipa);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.phoneme-card-hint {
+  font-size: 11px;
+  color: var(--c-muted);
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 音标详情面板 */
+.phoneme-detail-panel {
+  background: var(--c-surface);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 12px 0;
+  box-shadow: var(--shadow-md);
+  animation: fadeIn .2s ease;
+}
+.phoneme-detail-panel[hidden] { display: none; }
+.phoneme-detail-ipa {
+  font-family: var(--font-ipa);
+  font-size: 72px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1;
+  margin: 6px 0;
+}
+.phoneme-detail-rules {
+  background: linear-gradient(135deg, #FFF9E6, #FFF4D5);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border: 1px solid #F5D78E;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #5A4A00;
+}
+
+/* 录音区 */
+.phoneme-rec-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #F0F9FF, #E8F4FD);
+  border: 1px solid #BEE3F8;
+}
+
+/* 音标浮窗按钮 */
+.phoneme-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 90px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5DAEDE, #2ECC71);
+  color: #fff;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: var(--font-ipa);
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+  cursor: pointer;
+  z-index: 20;
+  transition: transform .2s ease, box-shadow .2s;
+  display: flex; align-items: center; justify-content: center;
+}
+.phoneme-fab:active { transform: scale(.9); box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+@media (orientation: landscape) and (min-width: 900px) {
+  .phoneme-fab { right: 32px; bottom: 32px; }
+}
+
+/* 音标浮窗弹窗 */
+.phoneme-popup-mask {
+  z-index: 210;
+}
+.phoneme-popup-modal {
+  max-width: 640px !important;
+  max-height: 92vh !important;
+  display: flex;
+  flex-direction: column;
+}
+.phoneme-popup-content {
+  overflow-y: auto;
+  flex: 1;
+}

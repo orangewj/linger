@@ -6,6 +6,7 @@
 //   #/result/:chapterId?c=&t=           结算页
 //   #/stickers                          贴纸册
 //   #/dino                              小恐龙
+//   #/phoneme-chart                     音标大全
 //   #/parent                            家长后台
 
 const routes = new Map();
