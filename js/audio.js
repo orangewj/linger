@@ -7,6 +7,10 @@ import { getState } from "./store.js";
 let ctx = null;                 // 全局 AudioContext 单例
 let voicesReady = false;        // speechSynthesis 是否就绪
 let unlocked = false;           // 音频是否已解锁（首屏点击后）
+let playing = false;            // 播放锁：防止重复点击
+
+/** 查询是否正在播放 */
+export function isPlaying() { return playing; }
 
 /** 获取 AudioContext（懒初始化） */
 function getContext() {
@@ -129,30 +133,42 @@ function playBuffer(audioBuf, rate = 1) {
 
 /** 播放音标：优先本地文件 */
 export async function playPhoneme(phonemeId, rate = 1) {
-  const localPath = `assets/audio/phonemes/${phonemeId}.mp3`;
-  const sources = [
-    () => fetchLocalAudio(localPath).then(buf => playBuffer(buf, rate)),
-    () => speakTTS("", { rate }) // 音标名无法被词典识别，直接用 TTS 兜底；这里不朗读，留给上层组合朗读例词
-  ];
-  for (const src of sources) {
-    try { await src(); return true; } catch (_) { /* 继续降级 */ }
+  if (playing) return false;
+  playing = true;
+  try {
+    const localPath = `assets/audio/phonemes/${phonemeId}.mp3`;
+    const sources = [
+      () => fetchLocalAudio(localPath).then(buf => playBuffer(buf, rate)),
+      () => speakTTS("", { rate }) // 音标名无法被词典识别，直接用 TTS 兜底；这里不朗读，留给上层组合朗读例词
+    ];
+    for (const src of sources) {
+      try { await src(); return true; } catch (_) { /* 继续降级 */ }
+    }
+    return false;
+  } finally {
+    playing = false;
   }
-  return false;
 }
 
-/** 播放单词：本地（Web Audio 支持慢速）→ 有道词典（Audio 元素跨域）→ TTS 兆底 */
+/** 播放单词：本地（Web Audio 支持慢速）→ 有道词典（Audio 元素跨域）→ TTS 兜底 */
 export async function playWord(word, rate = 1) {
-  const localPath = `assets/audio/words/${encodeURIComponent(word)}.mp3`;
-  const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word)}&type=2`;
-  const sources = [
-    () => fetchLocalAudio(localPath).then(buf => playBuffer(buf, rate)),
-    () => playAudioElement(youdaoUrl, 2500),
-    () => speakTTS(word, { rate })
-  ];
-  for (const src of sources) {
-    try { await src(); return true; } catch (_) { /* 继续降级 */ }
+  if (playing) return false;
+  playing = true;
+  try {
+    const localPath = `assets/audio/words/${encodeURIComponent(word)}.mp3`;
+    const youdaoUrl = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word)}&type=2`;
+    const sources = [
+      () => fetchLocalAudio(localPath).then(buf => playBuffer(buf, rate)),
+      () => playAudioElement(youdaoUrl, 2500),
+      () => speakTTS(word, { rate })
+    ];
+    for (const src of sources) {
+      try { await src(); return true; } catch (_) { /* 继续降级 */ }
+    }
+    return false;
+  } finally {
+    playing = false;
   }
-  return false;
 }
 
 /** 朗读音标提示短语（如 "/θ/ 舌头夹牙齿中间"），仅 TTS 中文 */

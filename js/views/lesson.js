@@ -3,7 +3,7 @@
 
 import { el, $, toast } from "../util.js";
 import { getChapter, loadAll, getPhoneme, wordsForChapter } from "../data.js";
-import { playPhoneme, playWord, speakHint } from "../audio.js";
+import { playPhoneme, playWord, speakHint, isPlaying } from "../audio.js";
 import { go } from "../router.js";
 import {
   markPhonemeLearned, getLearnedPhonemes, isChapterFullyLearned
@@ -101,9 +101,12 @@ export async function mount(container, params) {
     const grid = el("div", { class: "word-grid" });
     for (const w of words) {
       const card = el("div", { class: "word-card", onclick: async () => {
+        if (isPlaying()) return;
+        card.classList.add("is-playing");
         card.style.transform = "scale(.92)";
         setTimeout(() => card.style.transform = "", 150);
         await playWord(w.word, parseFloat(rateBtn?.dataset?.rate || 1));
+        card.classList.remove("is-playing");
       } }, [
         el("div", { class: "emoji" }, [w.emoji]),
         el("div", { class: "word" }, [w.word]),
@@ -238,10 +241,13 @@ function renderHero(pageContainer, hero, dots, phonemeIds, chapterId, idx) {
 
   // 播放按钮组
   const btnRow = el("div", { class: "btn-row", style: { marginTop: "14px" } }, [
-    el("button", { class: "btn btn-primary", onclick: async () => {
+    el("button", { class: "btn btn-primary", onclick: async function() {
+      if (isPlaying()) return;
+      this.classList.add("is-playing");
       if (ph.examples && ph.examples[0]) {
         await playWord(ph.examples[0], parseFloat(rateBtn?.dataset?.rate || 1));
       }
+      this.classList.remove("is-playing");
     } }, [`🔊 听发音`]),
     el("button", { class: "btn btn-accent", onclick: () => speakHint(ph.hint) },
       [`🗣️ 读提示`])
@@ -276,7 +282,12 @@ function renderHero(pageContainer, hero, dots, phonemeIds, chapterId, idx) {
     for (const ex of ph.examples) {
       row.append(el("button", {
         class: "btn",
-        onclick: () => playWord(ex, parseFloat(rateBtn?.dataset?.rate || 1))
+        onclick: async function() {
+          if (isPlaying()) return;
+          this.classList.add("is-playing");
+          await playWord(ex, parseFloat(rateBtn?.dataset?.rate || 1));
+          this.classList.remove("is-playing");
+        }
       }, [ex]));
     }
     hero.append(row);

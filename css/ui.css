@@ -303,6 +303,17 @@
 .word-card .ipa   { color: var(--c-primary-d); font-size: 14px; margin-top: 2px; }
 .word-card .cn    { color: var(--c-muted); font-size: 12px; }
 
+/* 播放中状态 */
+@keyframes audio-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(93, 174, 222, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(93, 174, 222, 0); }
+}
+.is-playing {
+  opacity: 0.7;
+  pointer-events: none;
+  animation: audio-pulse 1s ease infinite;
+}
+
 /* 教学步骤指示条 */
 .step-bar {
   display: flex; gap: 6px;

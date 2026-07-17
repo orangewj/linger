@@ -2,7 +2,7 @@
 
 import { el, toast, vibrate, sleep } from "../util.js";
 import { getChapter, loadAll, getAllSync } from "../data.js";
-import { playWord, sfxCorrect, sfxWrong, sfxBoss } from "../audio.js";
+import { playWord, sfxCorrect, sfxWrong, sfxBoss, isPlaying } from "../audio.js";
 import { buildQuiz, checkAnswer, recordWrong, recordPassed } from "../engine.js";
 import { go } from "../router.js";
 
@@ -94,7 +94,12 @@ async function renderListenChoosePhoneme(body, q, container) {
     el("div", { class: "quiz-focus" }, [q.word]),
     el("button", {
       class: "btn btn-primary", style: { margin: "0 auto", display: "block" },
-      onclick: () => playWord(q.word, 0.8)
+      onclick: async function() {
+        if (isPlaying()) return;
+        this.classList.add("is-playing");
+        await playWord(q.word, 0.8);
+        this.classList.remove("is-playing");
+      }
     }, ["🔊 再听一次"])
   ]);
   const choices = el("div", { class: "quiz-choices" });
@@ -130,7 +135,12 @@ async function renderLookChooseWord(body, q, container) {
     el("div", { class: "quiz-focus ipa" }, [q.focus]),
     el("button", {
       class: "btn btn-primary", style: { margin: "0 auto", display: "block" },
-      onclick: () => playWord(q.answer, 0.8)
+      onclick: async function() {
+        if (isPlaying()) return;
+        this.classList.add("is-playing");
+        await playWord(q.answer, 0.8);
+        this.classList.remove("is-playing");
+      }
     }, ["🔊 听一下提示音"])
   ]);
   const choices = el("div", { class: "quiz-choices" });
@@ -165,7 +175,12 @@ async function renderComparePair(body, q, container) {
     el("div", { class: "quiz-focus" }, [`${q.wordA} ↔ ${q.wordB}`]),
     el("button", {
       class: "btn btn-accent", style: { margin: "0 auto", display: "block" },
-      onclick: async () => { await playWord(q.wordA, 0.8); await sleep(400); await playWord(q.wordB, 0.8); }
+      onclick: async function() {
+        if (isPlaying()) return;
+        this.classList.add("is-playing");
+        await playWord(q.wordA, 0.8); await sleep(400); await playWord(q.wordB, 0.8);
+        this.classList.remove("is-playing");
+      }
     }, ["🔊 连播两次"])
   ]);
   const choices = el("div", { class: "quiz-choices" });
@@ -270,7 +285,12 @@ async function renderMysteryWord(body, q, container) {
     el("div", { class: "ipa", style: { color: "#5D6D7E" } }, [`读音：/${q.ipa}/   中文：${q.cn}`]),
     el("button", {
       class: "btn btn-primary", style: { margin: "12px auto", display: "block" },
-      onclick: () => playWord(q.word, 0.75)
+      onclick: async function() {
+        if (isPlaying()) return;
+        this.classList.add("is-playing");
+        await playWord(q.word, 0.75);
+        this.classList.remove("is-playing");
+      }
     }, ["🔊 参考答案"]),
     el("div", { style: { color: "#8896A6", fontSize: "13px" } }, ["请家长为孩子打星（1~3 星）："]),
     starRow,
