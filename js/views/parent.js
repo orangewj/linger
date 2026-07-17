@@ -2,7 +2,8 @@
 
 import { el, $, toast } from "../util.js";
 import {
-  getAllStudentNames, getUserStateByName, changeAdminPassword
+  getAllStudentNames, getUserStateByName, changeAdminPassword,
+  setUserSettingByName
 } from "../store.js";
 import { chapterList, loadAll, getPhoneme, getAllSync } from "../data.js";
 import { playWord } from "../audio.js";
@@ -212,12 +213,48 @@ function renderReportTab(content, username) {
 
   // 设置区（对该用户的设置）
   content.append(el("h4", { style: { marginTop: "16px" } }, ["⚙️ 该用户设置"]));
-  content.append(makeSettingRow("朗读语速",
-    el("span", { style: { fontSize: "13px", color: "#8896A6" } }, [`${s.settings.ttsRate} ×（需该用户自行修改）`])
-  ));
-  content.append(makeSettingRow("每日限时",
-    el("span", { style: { fontSize: "13px", color: "#8896A6" } }, [`${s.settings.dailyLimitMin} 分钟`])
-  ));
+  // 朗读语速（可编辑）
+  const rateOptions = [0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2];
+  const rateSelect = el("select", {
+    style: { padding: "10px 12px", border: "1px solid #E5EEF7", borderRadius: "10px", background: "#F7FAFF", fontSize: "15px" },
+    onchange: function() {
+      const val = parseFloat(this.value);
+      setUserSettingByName(username, "ttsRate", val);
+      toast(`✅ 已将 ${username} 的朗读语速设为 ${val} ×`);
+    }
+  });
+  for (const rate of rateOptions) {
+    const opt = el("option", { value: rate }, [`${rate} ×`]);
+    if (rate === s.settings.ttsRate) opt.selected = true;
+    rateSelect.append(opt);
+  }
+  if (!rateOptions.includes(s.settings.ttsRate)) {
+    const opt = el("option", { value: s.settings.ttsRate, selected: true }, [`${s.settings.ttsRate} ×（自定义）`]);
+    rateSelect.append(opt);
+  }
+  content.append(makeSettingRow("朗读语速", rateSelect));
+
+  // 每日限时（可编辑）
+  const limitOptions = [10, 15, 20, 25, 30, 45, 60, 90, 120];
+  const limitSelect = el("select", {
+    style: { padding: "10px 12px", border: "1px solid #E5EEF7", borderRadius: "10px", background: "#F7FAFF", fontSize: "15px" },
+    onchange: function() {
+      const val = parseInt(this.value, 10);
+      setUserSettingByName(username, "dailyLimitMin", val);
+      toast(`✅ 已将 ${username} 的每日限时设为 ${val} 分钟`);
+    }
+  });
+  for (const min of limitOptions) {
+    const opt = el("option", { value: min }, [`${min} 分钟`]);
+    if (min === s.settings.dailyLimitMin) opt.selected = true;
+    limitSelect.append(opt);
+  }
+  // 若当前值不在预设列表中，补一个自定义项
+  if (!limitOptions.includes(s.settings.dailyLimitMin)) {
+    const opt = el("option", { value: s.settings.dailyLimitMin, selected: true }, [`${s.settings.dailyLimitMin} 分钟（自定义）`]);
+    limitSelect.append(opt);
+  }
+  content.append(makeSettingRow("每日限时", limitSelect));
 }
 
 /** Tab2：录音检查 + 打分（指定用户） */

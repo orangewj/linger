@@ -20,7 +20,7 @@ const DEFAULT_STATE = {
   },
   stickers: [],           // 已获得贴纸 id 列表
   settings: {
-    ttsRate:    0.8,
+    ttsRate:    1,
     sfx:        true,
     lang:       "en-GB",
     dailyLimitMin: 15,
@@ -227,6 +227,25 @@ export function scoreRecordingForUser(username, recordingId, score) {
   if (!s.recordings[recordingId]) s.recordings[recordingId] = { createdAt: Date.now(), score: 0 };
   s.recordings[recordingId].score = score;
   try { localStorage.setItem(key, JSON.stringify(s)); } catch (_) {}
+}
+
+/** 为指定用户写入设置项（家长后台修改用） */
+export function setUserSettingByName(username, settingKey, value) {
+  const key = KEY_PREFIX + username;
+  let s;
+  try {
+    const raw = localStorage.getItem(key);
+    s = raw ? JSON.parse(raw) : null;
+  } catch (_) { s = null; }
+  if (!s || typeof s !== "object") s = clone(DEFAULT_STATE);
+  if (!s.settings) s.settings = clone(DEFAULT_STATE.settings);
+  s.settings[settingKey] = value;
+  try { localStorage.setItem(key, JSON.stringify(s)); } catch (_) {}
+  // 如果修改的是当前登录用户，同步更新缓存
+  if (username === currentUser && cache) {
+    if (!cache.settings) cache.settings = clone(DEFAULT_STATE.settings);
+    cache.settings[settingKey] = value;
+  }
 }
 
 /** 当前用户的数据 key */
