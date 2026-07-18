@@ -6,7 +6,8 @@ import { loadAll, getAllSync } from "../data.js";
 import { playPhoneme, playWord, isPlaying } from "../audio.js";
 import { go } from "../router.js";
 import {
-  isRecordingSupported, isRecording as isRec,
+  isRecordingSupported, isAnyRecordingAvailable, recordWithNativeApp,
+  isRecording as isRec,
   startRecording, stopRecording, saveRecording,
   getRecording, getRecordingScore, playBlob
 } from "../recorder.js";
@@ -72,7 +73,7 @@ async function renderChart(container, showHeader) {
   }
 
   // 全局录音栏（固定区域，不随详情面板销毁）
-  if (enableRecording && isRecordingSupported()) {
+  if (enableRecording && isAnyRecordingAvailable()) {
     container.append(buildRecordingBar());
   }
 
@@ -228,6 +229,7 @@ function showDetail(ph) {
 
 /** 构建全局录音栏（独立于详情面板，始终可见） */
 function buildRecordingBar() {
+  const useMediaRecorder = isRecordingSupported();
   const recBox = el("div", { class: "phoneme-rec-bar" });
 
   const statusDot = el("span", {
@@ -244,10 +246,41 @@ function buildRecordingBar() {
   const recBtn = el("button", {
     class: "btn", style: { background: "#E74C3C", color: "#fff", minWidth: "130px", flexShrink: "0" },
     onclick: async () => {
-      if (isRec()) {
+      if (useMediaRecorder) {
+        if (isRec()) {
+          recBtn.disabled = true;
+          statusText.textContent = "保存中…";
+          const blob = await stopRecording();
+          if (blob) {
+            await saveRecording(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID, blob);
+            toast("✅ 练习录音已保存！");
+            statusText.textContent = "已保存，可以回放或继续练习";
+            statusDot.style.background = "#27AE60";
+            statusDot.style.animation = "";
+            playbackBtn.style.display = "";
+          } else {
+            statusText.textContent = "保存失败，请重试";
+            statusDot.style.background = "#ccc";
+            statusDot.style.animation = "";
+          }
+          recBtn.textContent = "🎤 开始录音";
+          recBtn.disabled = false;
+        } else {
+          const ok = await startRecording();
+          if (ok) {
+            recBtn.textContent = "⏹️ 停止并保存";
+            statusDot.style.background = "#E74C3C";
+            statusDot.style.animation = "rec-pulse 1s infinite";
+            statusText.textContent = "正在录音…可以自由浏览和跟读";
+          } else {
+            toast("无法启动录音，请允许麦克风权限");
+          }
+        }
+      } else {
+        // 降级：调用系统原生录音应用
         recBtn.disabled = true;
-        statusText.textContent = "保存中…";
-        const blob = await stopRecording();
+        statusText.textContent = "正在打开录音…";
+        const blob = await recordWithNativeApp();
         if (blob) {
           await saveRecording(CHART_CHAPTER_ID, PRACTICE_PHONEME_ID, blob);
           toast("✅ 练习录音已保存！");
@@ -256,22 +289,10 @@ function buildRecordingBar() {
           statusDot.style.animation = "";
           playbackBtn.style.display = "";
         } else {
-          statusText.textContent = "保存失败，请重试";
-          statusDot.style.background = "#ccc";
-          statusDot.style.animation = "";
+          statusText.textContent = "录音已取消";
         }
         recBtn.textContent = "🎤 开始录音";
         recBtn.disabled = false;
-      } else {
-        const ok = await startRecording();
-        if (ok) {
-          recBtn.textContent = "⏹️ 停止并保存";
-          statusDot.style.background = "#E74C3C";
-          statusDot.style.animation = "rec-pulse 1s infinite";
-          statusText.textContent = "正在录音…可以自由浏览和跟读";
-        } else {
-          toast("无法启动录音，请允许麦克风权限");
-        }
       }
     }
   }, ["🎤 开始录音"]);

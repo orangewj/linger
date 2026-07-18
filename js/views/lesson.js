@@ -9,7 +9,8 @@ import {
   markPhonemeLearned, getLearnedPhonemes, isChapterFullyLearned
 } from "../store.js";
 import {
-  isRecordingSupported, isRecording as isRec,
+  isRecordingSupported, isAnyRecordingAvailable, recordWithNativeApp,
+  isRecording as isRec,
   startRecording, stopRecording, saveRecording,
   getRecording, getRecordingScore, playBlob
 } from "../recorder.js";
@@ -294,8 +295,9 @@ function renderHero(pageContainer, hero, dots, phonemeIds, chapterId, idx) {
     hero.append(row);
   }
 
-  // 录音功能区
-  if (isRecordingSupported()) {
+  // 录音功能区（支持 MediaRecorder 或系统原生录音降级）
+  if (isAnyRecordingAvailable()) {
+    const useMediaRecorder = isRecordingSupported();
     const recBox = el("div", {
       style: {
         marginTop: "16px", padding: "12px 16px", borderRadius: "12px",
@@ -324,35 +326,54 @@ function renderHero(pageContainer, hero, dots, phonemeIds, chapterId, idx) {
       class: "btn btn-primary",
       style: { background: "#E74C3C", minWidth: "120px" },
       onclick: async () => {
-        if (isRec()) {
-          // 停止录音
+        if (useMediaRecorder) {
+          // 使用 MediaRecorder 的完整流程
+          if (isRec()) {
+            // 停止录音
+            recBtn.disabled = true;
+            statusText.textContent = "保存中…";
+            const blob = await stopRecording();
+            if (blob) {
+              await saveRecording(chapterId, phonemeIds[idx], blob);
+              toast("✅ 录音已保存！");
+              statusText.textContent = "已保存，点击回放听听";
+              statusDot.style.background = "#27AE60";
+              // 显示回放按钮
+              playbackBtn.style.display = "";
+            } else {
+              statusText.textContent = "录音失败，请重试";
+              statusDot.style.background = "#ccc";
+            }
+            recBtn.textContent = "🎤 开始录音";
+            recBtn.disabled = false;
+          } else {
+            // 开始录音
+            const ok = await startRecording();
+            if (ok) {
+              recBtn.textContent = "⏹️ 停止录音";
+              statusDot.style.background = "#E74C3C";
+              statusDot.style.animation = "pulse 1s infinite";
+              statusText.textContent = "正在录音…请发音";
+            } else {
+              toast("无法启动录音，请允许麦克风权限");
+            }
+          }
+        } else {
+          // 降级：调用系统原生录音应用
           recBtn.disabled = true;
-          statusText.textContent = "保存中…";
-          const blob = await stopRecording();
+          statusText.textContent = "正在打开录音…";
+          const blob = await recordWithNativeApp();
           if (blob) {
             await saveRecording(chapterId, phonemeIds[idx], blob);
             toast("✅ 录音已保存！");
             statusText.textContent = "已保存，点击回放听听";
             statusDot.style.background = "#27AE60";
-            // 显示回放按钮
             playbackBtn.style.display = "";
           } else {
-            statusText.textContent = "录音失败，请重试";
-            statusDot.style.background = "#ccc";
+            statusText.textContent = "录音已取消";
           }
           recBtn.textContent = "🎤 开始录音";
           recBtn.disabled = false;
-        } else {
-          // 开始录音
-          const ok = await startRecording();
-          if (ok) {
-            recBtn.textContent = "⏹️ 停止录音";
-            statusDot.style.background = "#E74C3C";
-            statusDot.style.animation = "pulse 1s infinite";
-            statusText.textContent = "正在录音…请发音";
-          } else {
-            toast("无法启动录音，请允许麦克风权限");
-          }
         }
       }
     }, ["🎤 开始录音"]);

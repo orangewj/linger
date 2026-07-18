@@ -41,9 +41,41 @@ function parsePhonemeId(id, username, chapterId) {
   return id.startsWith(prefix) ? id.slice(prefix.length) : id;
 }
 
-/** 检查浏览器是否支持录音 */
+/** 检查浏览器是否支持 MediaRecorder 录音 */
 export function isRecordingSupported() {
   return !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+}
+
+/** 检查是否可用设备原生录音（移动端降级方案） */
+export function canUseNativeRecording() {
+  return 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+}
+
+/** 综合判断：是否有任意可用的录音方式 */
+export function isAnyRecordingAvailable() {
+  return isRecordingSupported() || canUseNativeRecording();
+}
+
+/** 通过系统原生录音应用录音（降级方案，适用于非安全上下文的移动设备） */
+export function recordWithNativeApp() {
+  return new Promise((resolve) => {
+    const input = document.createElement("input");
+    input.type = "file";
+    input.accept = "audio/*";
+    input.style.display = "none";
+    input.onchange = () => {
+      const file = input.files?.[0];
+      document.body.removeChild(input);
+      resolve(file || null);
+    };
+    // 用户取消选择时也返回 null
+    input.addEventListener("cancel", () => {
+      document.body.removeChild(input);
+      resolve(null);
+    });
+    document.body.appendChild(input);
+    input.click();
+  });
 }
 
 /** 开始录音 */
